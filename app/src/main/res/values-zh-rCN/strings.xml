@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_about_setting">关于 %1$s</string>
+    <string name="app_name">Eigentone</string>
+    <string name="widget_description">显示当前预设，并提供电源、直通与切换下一个预设按钮。</string>
+    <string name="widget_turn_on">开启</string>
+    <string name="widget_bypass">直通</string>
+    <string name="widget_next">下一个</string>
+    <string name="media_access_label">Eigentone 分应用预设</string>
+    <string name="ui_controls_section">控件</string>
+    <string name="ui_colour_saturation">饱和度</string>
+    <string name="ui_colour_lightness">亮度</string>
+    <string name="ui_strip_now_playing">正在播放：%1$s</string>
+    <string name="ui_strip_show_playing">显示当前播放应用</string>
+    <string name="ui_scale_controls">同步放大控件</string>
+    <string name="help_scale_controls_title">同步放大控件</string>
+    <string name="help_scale_controls_body">按钮、滑块及间距会随字号一同放大，使整个应用整体变大，效果类似 Android 的显示大小设置。开启后部分页面可能需要更多滚动。</string>
+</resources>

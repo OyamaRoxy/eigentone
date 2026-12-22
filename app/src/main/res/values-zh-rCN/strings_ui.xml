@@ -1,0 +1,1632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_change_preset" formatted="false">切换预设</string>
+    <string name="ui_clip_risk" formatted="false">削波风险</string>
+    <string name="ui_more" formatted="false">更多</string>
+    <string name="ui_all_presets" formatted="false">全部预设</string>
+    <string name="ui_this_preset" formatted="false">当前预设</string>
+    <string name="ui_files_and_backup" formatted="false">文件与备份</string>
+    <string name="ui_headphones" formatted="false">耳机</string>
+    <string name="ui_listening_tools" formatted="false">听音工具</string>
+    <string name="ui_off" formatted="false">关闭</string>
+    <string name="ui_compare_measurements" formatted="false">对比频响测试</string>
+    <string name="ui_compare_measurements_intro" formatted="false">不同评测机构对同一款耳机的测试结果各有差异。播放一段音乐并在不同版本间切换试听，各版本的响度已自动对齐至当前听感。</string>
+    <string name="ui_could_not_download_measurements" formatted="false">无法下载这些频响测试数据，请检查网络连接后重试。</string>
+    <string name="ui_what_i_had" formatted="false">原有调音</string>
+    <string name="ui_dynamic_eq" formatted="false">清晰度</string>
+    <string name="ui_harshness_tamer" formatted="false">刺耳抑制</string>
+    <string name="ui_boom_tamer" formatted="false">轰头抑制</string>
+    <string name="ui_tamers_unavailable" formatted="false">当前手机不支持这些功能所需的额外频段，因此在此设备上不会生效。</string>
+    <string name="help_dynamic_eq_title" formatted="false">清晰度</string>
+    <string name="help_dynamic_eq_body" formatted="false">仅在特定频段声音过大时将其动态压低，其余时间保持原声不变；而普通均衡器衰减则会全程让声音发闷。该设置随各个预设单独保存。</string>
+    <string name="help_harsh_tamer_title" formatted="false">刺耳抑制</string>
+    <string name="help_harsh_tamer_body" formatted="false">当 4 至 9 kHz 附近的尖锐高频（如齿音和镲片）过响时自动压制。调得过高会让音乐发闷，建议仅调至刚好缓解刺耳感即可。</string>
+    <string name="help_boom_tamer_title" formatted="false">轰头抑制</string>
+    <string name="help_boom_tamer_body" formatted="false">当约 110 Hz 以下的极低频突然涌起时自动收束，让低音厚重的曲目保持干净利落，同时不会削弱其他频段的厚度。</string>
+    <string name="help_add_shared_body" formatted="false">粘贴他人分享给你的代码。它将被添加为新预设，不会覆盖你原有的其他预设。</string>
+    <string name="help_add_shared_title" formatted="false">添加分享的音效</string>
+    <string name="help_analyser_body" formatted="false">仅在打开此界面时，在曲线后方实时显示各频段的电平。Android 要求为此授予麦克风权限，但应用仅读取当前正在播放音频的电平。最低频段的显示颗粒感较粗。\n\n图表旁边的细条显示输出电平，点击可查看详细说明。</string>
+    <string name="help_analyser_title" formatted="false">频谱分析仪</string>
+    <string name="help_auto_switch_body" formatted="false">每当此输出设备连接时自动加载指定预设。如果同时命中了分应用预设，则以最近一次触发的为准：连接耳机时加载该输出设备的预设，另一个应用开始播放时则切换为该应用的预设。</string>
+    <string name="help_auto_switch_title" formatted="false">自动切换</string>
+    <string name="help_backup_body" formatted="false">将你的预设、曲线模板、输出设备与分应用选择以及收藏保存为文件，其中也包含双耳校准和听力测试记录。不属于预设的其他全局设置（如左右平衡和夜间模式）不会包含在内。</string>
+    <string name="help_backup_title" formatted="false">备份预设</string>
+    <string name="help_balance_body" formatted="false">将声音偏向左耳或右耳，适合觉得某一侧听起来偏小时使用。每个输出设备都会单独保存自己的左右平衡设置。\n\nEigentone 自行衰减其中一侧声道，因此无需 Shell 权限即可随处生效。其作用范围与 Eigentone 的均衡器一致（不含通话）。若希望通话也生效，请在 Android 的无障碍设置中调整音频平衡。\n\n如果你已在 Android 无障碍设置中调整过平衡，Eigentone 不会改动它，两者效果会叠加。</string>
+    <string name="help_balance_title" formatted="false">左右平衡</string>
+    <string name="help_bass_body" formatted="false">提升或衰减下方所设频率以下的低频段。当你保存或更新预设时，此项会随预设一并保存。</string>
+    <string name="help_bass_title" formatted="false">低频</string>
+    <string name="help_battery_body" formatted="false">系统的电池优化可能会在后台终止应用。允许后台运行有助于在锁屏时保持均衡器持续生效。</string>
+    <string name="help_battery_title" formatted="false">后台运行</string>
+    <string name="help_compare_blind_body" formatted="false">以随机顺序隐藏每个音效的名称，直到你做出选择，避免名称先入为主。你的选择结果会在最后揭晓。</string>
+    <string name="help_compare_blind_title" formatted="false">盲听对比</string>
+    <string name="help_compare_body" formatted="false">在相近响度下，即时切换对比两个预设，或对比某个预设与你当前的音效。在你确认选用之前，不会修改任何设置。</string>
+    <string name="help_compare_title" formatted="false">对比两种音效</string>
+    <string name="help_compressor_attack_body" formatted="false">声音超过阈值后压缩器介入的速度。较慢的起音时间可以让鼓点瞬态先通过，从而保留冲击力。</string>
+    <string name="help_compressor_attack_title" formatted="false">起音</string>
+    <string name="help_compressor_band_body" formatted="false">关闭此开关即可让该频段保持原样，不参与压缩。</string>
+    <string name="help_compressor_band_title" formatted="false">压缩此频段</string>
+    <string name="help_compressor_body" formatted="false">分别针对低频、中频和高频拉近响亮与轻柔部分的落差。可先选一种风格起步，再凭听感微调。夜间模式开启时会优先接管，而本功能会替代响度平衡。该设置随各个预设单独保存。</string>
+    <string name="help_compressor_crossover_body" formatted="false">前一个频段结束、下一个频段开始的分界频率。</string>
+    <string name="help_compressor_crossover_title" formatted="false">分频点</string>
+    <string name="help_compressor_knee_body" formatted="false">声音接近阈值时，压缩介入的平滑程度。数值越高，过渡越自然、越不易察觉。</string>
+    <string name="help_compressor_knee_title" formatted="false">拐点</string>
+    <string name="help_compressor_makeup_body" formatted="false">在压缩之后重新提升该频段音量，以补偿压缩过程损失的电平。</string>
+    <string name="help_compressor_makeup_title" formatted="false">补偿增益</string>
+    <string name="help_compressor_ratio_body" formatted="false">超过阈值的信号被压低的力度。例如 4 : 1 表示输入超出阈值 4 dB 时，输出仅超出 1 dB。2 : 1 左右属于轻度压缩。</string>
+    <string name="help_compressor_ratio_title" formatted="false">压缩比</string>
+    <string name="help_compressor_release_body" formatted="false">声音回落至阈值以下后，压缩器松开的速度。过短容易引起声音抽吸抖动，较长则更平稳顺滑。</string>
+    <string name="help_compressor_release_title" formatted="false">释放</string>
+    <string name="help_compressor_threshold_body" formatted="false">高于此电平的声音会被压低。数值越低，被压缩的音乐内容越多。手机音量不会影响它，因为处理发生在音量控制之前。它的检测基准位于前级增益之前，因此调整前级或均衡器的自动动态余量都不会改变压缩力度。</string>
+    <string name="help_compressor_threshold_title" formatted="false">阈值</string>
+    <string name="help_compressor_title" formatted="false">多段压缩器</string>
+    <string name="help_correction_body" formatted="false">控制此预设自带滤波器（如耳机校准）的应用强度。100% 为原始设计效果，0% 则移除这些滤波器并保留你的推子与音色调节。如果声音听起来发闷或偏暗，可以尝试调低此项。</string>
+    <string name="help_correction_title" formatted="false">耳机校准</string>
+    <string name="help_crash_report_body" formatted="false">最近一次崩溃的技术记录，仅保存在本机。你可以自行决定是否分享，删除后即彻底清除。</string>
+    <string name="help_crash_report_title" formatted="false">崩溃报告</string>
+    <string name="help_diagnostics_body" formatted="false">复制关于手机与音频引擎的技术详情，方便反馈问题。除非你手动粘贴发送，否则不会上传任何信息。</string>
+    <string name="help_diagnostics_title" formatted="false">状态详情</string>
+    <string name="help_ear_correction_body" formatted="false">根据听力测试结果，为左右耳分别应用独立的均衡器。它会在每个频点补偿双耳差异的一半，且切换预设时保持开启。由于测试也会一并反映耳机特性，每副耳机都会保存各自的校准数据，并在连接时自动启用。佩戴贴合度会影响测试结果，若听感不对可重新测试。每副耳机的最新测试结果都会保留，移除后以后仍可重新开启。</string>
+    <string name="help_ear_correction_title" formatted="false">双耳校准</string>
+    <string name="help_engine_mode_body" formatted="false">全局模式会覆盖 Android 允许的所有应用，自动模式会优先尝试此方式。如果均衡器没有效果，请尝试分应用模式，它仅作用于主动声明音频会话的播放器，且这些播放器需在 Eigentone 之后启动。</string>
+    <string name="help_engine_mode_title" formatted="false">音频引擎</string>
+    <string name="help_eq_mode_body" formatted="false">两种模式共同塑造同一段声音并可协同工作。图形均衡器提供固定频段推子，调节最快捷；参数均衡器允许自由设定每个滤波器的精确频率和带宽，更适合精准修正特定频点问题。</string>
+    <string name="help_eq_mode_title" formatted="false">参数均衡器与图形均衡器</string>
+    <string name="help_export_file_body" formatted="false">将当前预设的音效保存为 GraphicEQ 文本文件，可供兼容 AutoEq 的应用及 Equalizer APO 读取。环绕声和预设之外的全局设置不会包含在内。</string>
+    <string name="help_export_file_title" formatted="false">导出 EQ 文件</string>
+    <string name="help_export_parametric_body" formatted="false">将当前预设的滤波器保存为 ParametricEQ 文本文件，供兼容 AutoEq 的应用及 Equalizer APO 使用。仅适用于由滤波器构成的预设，因为推子和导入的频响曲线无法以该格式写入。</string>
+    <string name="help_export_parametric_title" formatted="false">导出滤波器文件</string>
+    <string name="help_favorites_body" formatted="false">为你常切换的预设加星标收藏。通知栏中的“下一个预设”按钮会按顺序在收藏的预设间轮换；如果未收藏任何预设，则在全部预设间轮换。</string>
+    <string name="help_favorites_title" formatted="false">收藏</string>
+    <string name="help_filter_enabled_body" formatted="false">在不删除该滤波器的情况下暂时关闭它，方便对比听出它的作用。</string>
+    <string name="help_filter_enabled_title" formatted="false">滤波器开关</string>
+    <string name="help_filter_type_body" formatted="false">钟形用于调整某一中心频率周围的频段；低架和高架分别调整该频率以下或以上的全部频段；高通滤除该频率以下的内容，低通滤除该频率以上的内容，衰减陡峭程度由斜率决定；倾斜可整体让声音更明亮或更温暖，按增益值同步抬高高频并压低低频（或相反），中心频率本身保持不变；陷波用于彻底切除极窄的频段（如啸叫或底噪嗡嗡声）；带通则只保留中心频率附近的一段声音，类似电话或收音机听感。</string>
+    <string name="help_filter_type_title" formatted="false">滤波器类型</string>
+    <string name="help_find_body" formatted="false">搜索 AutoEq 公开的耳机校准配置并添加你选中的方案，此功能需要联网。实测曲线只是起点，你的听感偏好与佩戴贴合度同样重要。</string>
+    <string name="help_find_title" formatted="false">查找耳机</string>
+    <string name="help_finder_body" formatted="false">一段简短的听音测试。系统会分几轮播放两个版本让你选出更喜欢的一个，随后 Eigentone 会根据你的选择生成一套预设。除非你手动保存，否则不会保留任何改动。</string>
+    <string name="help_finder_title" formatted="false">寻找专属音效</string>
+    <string name="help_frequency_body" formatted="false">此滤波器作用的音高位置。数值越低越偏向低频，数值越高越偏向高频。</string>
+    <string name="help_frequency_title" formatted="false">频率</string>
+    <string name="help_gain_body" formatted="false">此滤波器提升或衰减的幅度，单位为分贝（dB）。大约 3 dB 就能带来清晰而温和的变化。</string>
+    <string name="help_gain_title" formatted="false">增益</string>
+    <string name="help_graphic_bands_body" formatted="false">频段越多，调节越精细。10 段操作最快，31 段最精准但手指调节难度更高。切换段数时会尽量保留原有曲线的整体形状。</string>
+    <string name="help_graphic_bands_title" formatted="false">频段数</string>
+    <string name="help_graphic_body" formatted="false">从极低频到极高频的固定推子。它们显示的是每个频段的最终合成效果（预设原有曲线加上你的调整），因此 +3 dB 表示比完全无均衡器时高出 3 dB。切换预设时推子会自动移动到对应曲线位置，点击“重置”可恢复到预设原状。若预设衰减幅度超出推子下限（如低于手机扬声器的频响范围），推子会停在最底端，数值读数仍会显示真实值。你的改动会随预设保存。\n\n触控模式\n精准模式（准星）：只有按住推子滑块本身并拖动才会改变数值，轻点或划过滑轨不会误触。在任一模式下双击推子均可恢复至预设保存的值。平滑模式（波浪）：可直接在推子区域横向扫过画出曲线。\n\n视图模式\n滚动视图（箭头）：每根推子保留一指宽度，上方显示完整曲线概览。精准模式下可左右滑动，平滑模式下绘制时停靠边缘即可滚屏，两种模式下都可点击或拖动上方概览条。全部显示模式则将所有推子同屏呈现。\n\n点击横屏手机图标可在横屏下全屏展开所有推子。</string>
+    <string name="help_graphic_shapes_body" formatted="false">开箱即用的预设曲线模板。点选一个作为起点，再按喜好微调。它会替换当前推子曲线，但预设底层的耳机校准会继续保留并叠加生效。</string>
+    <string name="help_graphic_shapes_title" formatted="false">曲线模板</string>
+    <string name="help_graphic_smooth_body" formatted="false">柔化相邻推子之间的剧烈落差，听感通常更自然。再次点击可增强平滑效果。</string>
+    <string name="help_graphic_smooth_title" formatted="false">平滑曲线</string>
+    <string name="help_graphic_title" formatted="false">图形均衡器</string>
+    <string name="help_guide_body" formatted="false">几条简明实用建议，按对听感提升最显著的顺序排列。</string>
+    <string name="help_guide_title" formatted="false">获得最佳音质</string>
+    <string name="help_headroom_body" formatted="false">增益过高可能让音频超出上限并产生失真。此功能会按你设置的最大增益值自动压低整体电平，因此在增加均衡器增益时，音量可能会随之变小。</string>
+    <string name="help_headroom_title" formatted="false">自动动态余量</string>
+    <string name="help_hearing_body" formatted="false">在左右耳分别播放轻柔纯音，为你听觉相对薄弱的频段生成温和补偿曲线，并可分别校准左右耳。全程约需 3 分钟，本测试不构成医学诊断。</string>
+    <string name="help_hearing_title" formatted="false">听力测试</string>
+    <string name="help_import_file_body" formatted="false">从 AutoEq 或 Equalizer APO 文件（支持 ParametricEQ 或 GraphicEQ）导入并添加为新预设。导入 GraphicEQ 文件时会完整保留所有频点，不会向推子取整。</string>
+    <string name="help_import_file_title" formatted="false">导入 EQ 文件</string>
+    <string name="help_leveller_body" formatted="false">缓慢拉平响亮与轻柔段落的音量差，适合不同应用或曲目音量忽大忽小时使用。数值越高，动态越平缓。夜间模式与多段压缩器开启时会优先接管。</string>
+    <string name="help_leveller_title" formatted="false">响度平衡</string>
+    <string name="help_limiter_body" formatted="false">一道防止突发峰值失真的安全防线，通常无需关闭。</string>
+    <string name="help_limiter_threshold_body" formatted="false">限幅器开始介入的电平上限。建议保持在 -1 dB 附近，设得过低会让响亮段落变得闷平、音量偏小。</string>
+    <string name="help_limiter_threshold_title" formatted="false">限幅器阈值</string>
+    <string name="help_limiter_title" formatted="false">限幅器</string>
+    <string name="help_loudness_body" formatted="false">音乐音量调小时，人耳对低频和部分高频的敏感度比中频下降更快。此功能依据 ISO 226 等响度曲线，在你调低音量时自动维持接近常用音量下的三频平衡。它跟随手机音量估算入耳响度，每副耳机都会单独记住自己的常用音量。</string>
+    <string name="help_loudness_strength_body" formatted="false">控制等响度补偿的应用比例。100% 为曲线的完整补偿量。如果小音量下觉得低音过重轰头，可适当调低。每个输出设备都会单独保存设置，例如手机扬声器可以设得比耳机更低。</string>
+    <string name="help_loudness_strength_title" formatted="false">强度</string>
+    <string name="help_loudness_title" formatted="false">音量自适应</string>
+    <string name="help_low_latency_body" formatted="false">降低游戏和视频场景下的处理延迟，但低频控制精度会有所下降。</string>
+    <string name="help_low_latency_title" formatted="false">低延迟</string>
+    <string name="help_match_bypass_body" formatted="false">响度更大的声音往往听起来更有优势，容易干扰判断。开启后直通模式会保持相近响度，让你纯粹对比音色差异。响度匹配为估算值。</string>
+    <string name="help_match_bypass_title" formatted="false">等响度直通</string>
+    <string name="help_night_mode_body" formatted="false">缩小轻声与响亮段落的音量落差，让你在低音量下也能听清细节，同时避免突然炸耳。数值过高会让音乐动态显得平淡。</string>
+    <string name="help_night_mode_title" formatted="false">夜间模式</string>
+    <string name="help_night_schedule_amount_body" formatted="false">定时时段内夜间模式的应用强度。</string>
+    <string name="help_night_schedule_amount_title" formatted="false">定时强度</string>
+    <string name="help_night_schedule_body" formatted="false">在你设定的时间段自动开启夜间模式。仅在 Eigentone 运行时生效，且不会调低你在上方手动设定的更高强度。</string>
+    <string name="help_night_schedule_end_body" formatted="false">夜间模式自动关闭的时间，可跨越午夜。</string>
+    <string name="help_night_schedule_end_title" formatted="false">结束时间</string>
+    <string name="help_night_schedule_start_body" formatted="false">夜间模式自动开启的时间。</string>
+    <string name="help_night_schedule_start_title" formatted="false">开始时间</string>
+    <string name="help_night_schedule_title" formatted="false">夜间模式定时</string>
+    <string name="help_noise_mode_body" formatted="false">耳机在不同降噪模式下的声音表现可能不同，因此每个模式都可以绑定独立预设。Eigentone 无法直接读取耳机当前的降噪模式，请在此手动切换匹配。未单独指定预设的模式会沿用该输出设备的主预设。</string>
+    <string name="help_noise_mode_title" formatted="false">耳机降噪模式</string>
+    <string name="help_output_preset_body" formatted="false">选择当前已连接设备（如你的耳机或手机扬声器）自动加载的预设。</string>
+    <string name="help_output_preset_title" formatted="false">当前输出设备预设</string>
+    <string name="help_peak_finder_body" formatted="false">依次播放不同音高，询问你某个音是否比相邻音高明显突出。对你标记的频点会二次确认并缩小范围，最后给出建议滤波器，供你结合音乐试听对比后再决定是否保留。它捕捉的是你的主观听感，而非仪器测量。</string>
+    <string name="help_peak_finder_title" formatted="false">帮我查找峰谷</string>
+    <string name="help_per_app_access_body" formatted="false">Android 仅向拥有通知使用权的应用告知当前正在播放音频的应用。Eigentone 会忽略你的通知内容，仅读取正在播放的应用名称，且所有信息均留在本地。不授予此权限也不影响其他功能正常使用。</string>
+    <string name="help_per_app_access_title" formatted="false">为什么需要此权限</string>
+    <string name="help_per_app_body" formatted="false">当指定应用开始播放时自动加载对应预设，例如为 Spotify 和 YouTube 分别配置不同音效。如果同时存在输出设备预设，以最近一次触发的为准：新应用开始播放时切换为该应用预设，连接耳机时切换为该输出设备预设。</string>
+    <string name="help_per_app_title" formatted="false">分应用预设</string>
+    <string name="help_power_body" formatted="false">总开关用于开启或关闭 Eigentone，开启后会在后台持续运行直至你手动关闭。直通会暂时移除均衡器与所有音效方便对比原声，不会改动你的任何设置。</string>
+    <string name="help_power_title" formatted="false">总开关与直通</string>
+    <string name="help_preamp_body" formatted="false">在音频进入均衡器前整体提升或降低电平。此项随预设保存，修改后会将预设标记为已编辑。</string>
+    <string name="help_preamp_title" formatted="false">前级增益</string>
+    <string name="help_q_body" formatted="false">控制滤波器的作用带宽。数值越低，影响范围越宽、过渡越柔和；数值越高，作用范围越窄，适合精准修正单个问题频点。</string>
+    <string name="help_q_title" formatted="false">Q 值</string>
+    <string name="help_reset_body" formatted="false">恢复为平直预设，并清除夜间模式、左右平衡、双耳校准、响度及电平设置。你保存的预设、听力测试记录和输出设备配置都会保留。</string>
+    <string name="help_reset_title" formatted="false">重置音效设置</string>
+    <string name="help_restore_body" formatted="false">从备份文件导入预设、曲线模板、分应用选择、双耳校准和听力测试记录。相同标识的项目会被替换，其余现有数据保持不变。</string>
+    <string name="help_restore_title" formatted="false">恢复预设</string>
+    <string name="help_save_new_body" formatted="false">将当前音效另存为你自己的新预设，包含滤波器、图形均衡器、音色、环绕声、多段压缩器和前级增益。</string>
+    <string name="help_save_new_title" formatted="false">另存为新预设</string>
+    <string name="help_shape_amount_body" formatted="false">控制曲线模板的应用强度。100% 为原始设计效果，调低更轻微，调高更强烈。双击可恢复至 100%。</string>
+    <string name="help_shape_amount_title" formatted="false">应用强度</string>
+    <string name="help_shape_library_body" formatted="false">可按曲风、乐器、场景或听感问题搜索，或按曲线效果筛选（例如“增强低频”）。点击模板即可在当前音乐上试听，系统已做响度匹配以确保公平对比；在你点击“使用此模板”之前不会保留任何更改，应用时音量可能会有细微变化。标有来源的模板来自公开数据（如等响度曲线或哈曼听音测试），其余为设计的调音起点，并非实测曲线。缩略图从左到右覆盖 20 Hz 至 20 kHz。</string>
+    <string name="help_shape_library_title" formatted="false">曲线模板库</string>
+    <string name="help_shape_mode_body" formatted="false">“替换”会用该模板直接覆盖当前推子；“叠加”则将其累加到当前推子之上，方便组合多种效果（例如曲风曲线再叠一层消除刺耳的修正）。</string>
+    <string name="help_shape_mode_title" formatted="false">替换或叠加</string>
+    <string name="help_share_body" formatted="false">生成一段包含整套音效的文本代码发送给他人。代码中仅包含均衡器设置，不含任何个人隐私信息。</string>
+    <string name="help_share_title" formatted="false">分享此音效</string>
+    <string name="help_start_on_boot_body" formatted="false">如果重启手机或更新应用前均衡器处于开启状态，之后会自动恢复开启。</string>
+    <string name="help_start_on_boot_title" formatted="false">开机自启</string>
+    <string name="help_status_apps_body" formatted="false">分应用模式下 Eigentone 当前正在处理的播放器。</string>
+    <string name="help_status_apps_title" formatted="false">已挂载应用</string>
+    <string name="help_status_bands_body" formatted="false">曲线还原的精细程度。频段越多越精准，Eigentone 最高会请求 128 段。</string>
+    <string name="help_status_bands_title" formatted="false">EQ 频段</string>
+    <string name="help_status_control_body" formatted="false">显示 Eigentone 当前是否掌握音效控制权。若其他音频应用抢占了控制权，Eigentone 的设置可能会失效。</string>
+    <string name="help_status_control_title" formatted="false">控制状态</string>
+    <string name="help_status_mode_body" formatted="false">当前使用的音频通路模式。全局模式作用于所有可覆盖的应用，分应用模式则作用于单个播放器。</string>
+    <string name="help_status_mode_title" formatted="false">模式</string>
+    <string name="help_status_output_body" formatted="false">Eigentone 检测到的当前音频去向，系统据此决定加载哪套预设。</string>
+    <string name="help_status_output_title" formatted="false">输出</string>
+    <string name="help_status_readback_body" formatted="false">Eigentone 会从 Android 回读参数以确认生效。正常情况下所有频段均应匹配，例如 128/128。</string>
+    <string name="help_status_readback_title" formatted="false">已生效频段</string>
+    <string name="help_status_repairs_body" formatted="false">自上次启动以来，音效丢失后 Eigentone 自动重建的次数（例如 Android 音频服务重启时）。偶尔修复属于正常现象，但若次数持续上升，说明本机可能存在兼容性问题。</string>
+    <string name="help_status_repairs_title" formatted="false">修复次数</string>
+    <string name="help_status_running_body" formatted="false">音频效果当前是否已加载。</string>
+    <string name="help_status_running_title" formatted="false">运行中</string>
+    <string name="help_stereo_width_body" formatted="false">在保持低频居中的同时拓宽声场，该设置随预设保存。
+
+启用 Shell 权限运行时为真实声场拓宽：左右声道的差异成分会被放大（最高至两倍响度），使原本的立体声元素自然向外展开。与声道混合一样，该模式经由 Shell 权限处理，会给媒体音频增加约 90 ms 延迟；通话、闹钟与通知不受影响。
+
+未启用 Shell 权限时为柔和模式：由于 Android 不允许应用直接将一声道混入另一声道，系统改为让细小频段交替微偏左右，不增加延迟，但数值较高时人声结像可能会略微偏离中央。</string>
+    <string name="help_stereo_width_title" formatted="false">立体声宽度</string>
+    <string name="help_mono_title" formatted="false">单声道</string>
+    <string name="help_mono_body" formatted="false">将左右声道从轻微混合到完全合并为单声道。适用于单耳佩戴、单侧听力较弱，或听极左/极右声像分离的老录音。该设置随预设保存，因此分应用预设可仅在该应用播放时开启（无论是否叠加）。\n\nAndroid 原生音效只能独立处理单个声道，无法直接混音，因此 Eigentone 改用 Shell 权限实现，通过无线调试或 Shizuku 一次性配置即可。\n\nEigentone 会在媒体、游戏及其他应用播放时实时混音直至完全单声道，不影响通话、闹钟和通知。该过程会引入约 90 ms 延迟，看视频时人声口型可能略有滞后。若希望通话也生效，请在 Android 无障碍设置中开启“单声道音频”。\n\n注意事项\n• 手机重启后 Shell 权限会停止。在曾授权过无线调试的 Wi-Fi 网络下，Eigentone 会自动重新启动它；否则请点击“启动 Shell 权限”。\n• 旧版本在完全单声道时会切换 Android 系统的单声道音频。如果此前遗留了开启状态，Eigentone 会在下次启动 Shell 权限时自动关闭它，并在那之前向你提示。\n\n开启直通、关闭 Eigentone 或进行听力测试时，都会自动关闭此功能。</string>
+    <string name="ui_width_real" formatted="false">真实声场宽度，通过 Shell 权限实现，会给媒体增加约 90 ms 延迟。</string>
+    <string name="ui_width_failed">真实声场宽度未能启动，已回退为柔和模式：%1$s</string>
+    <string name="ui_width_gentle" formatted="false">当前暂用柔和模式，待 Shell 权限运行后生效。</string>
+    <string name="ui_width_kind" formatted="false">宽度模式</string>
+    <string name="ui_width_kind_gentle" formatted="false">柔和</string>
+    <string name="ui_width_kind_real" formatted="false">真实</string>
+    <string name="ui_width_kind_surround" formatted="false">环绕</string>
+    <string name="help_width_kind_body" formatted="false">选择下方滑块所控制的声场宽度模式，随预设保存，分应用预设可各自选用不同模式。
+
+柔和模式通过均衡器让细小频段交替微偏左右。随处可用且无延迟，但效果较为轻微，且可能让居中人声略微偏移。
+
+真实模式会放大左右声道的差异成分，让原有立体声元素自然展宽，同时中央结像与低频保持稳固。需要 Shell 权限并会给媒体增加约 90 ms 延迟，更适合听音乐而非玩游戏。在 Shell 权限运行前，会先以柔和模式替代。
+
+环绕模式调用手机自带的虚拟环绕声，试图将声场推向头外。效果最为明显，但不同手机表现差异较大，且可能带来音染。如果手机拒绝启用，将自动回退为柔和模式。</string>
+    <string name="ui_bluetooth" formatted="false">蓝牙</string>
+    <string name="ui_app_volume" formatted="false">应用音量</string>
+    <string name="ui_even_out_apps" formatted="false">平衡应用音量</string>
+    <string name="ui_even_out_apps_detail" formatted="false">自动学习各应用的播放响度，并分别调高或调低使其趋于一致。</string>
+    <string name="ui_even_out_learning" formatted="false">学习中</string>
+    <string name="ui_even_out_left_out" formatted="false">已排除</string>
+    <string name="ui_even_out_bring_back">将 %1$s 重新加入音量平衡</string>
+    <string name="ui_even_out_forget_title">移除 %1$s？</string>
+    <string name="ui_even_out_forget_body" formatted="false">选择“重置记录”会从头重新学习其响度；选择“排除”则今后始终保持该应用原有音量。</string>
+    <string name="ui_even_out_forget_short" formatted="false">重置记录</string>
+    <string name="ui_even_out_leave_out" formatted="false">排除</string>
+    <string name="ui_even_out_forgotten_one">已重置 %1$s 的记录</string>
+    <string name="ui_even_out_left_out_one">已排除 %1$s</string>
+    <string name="ui_even_out_as_is" formatted="false">保持原样</string>
+    <string name="ui_even_out_change">%1$s dB</string>
+    <string name="help_even_out_body" formatted="false">不同应用的默认音量差异很大，比如游戏往往比播客响得多。此功能会在播放过程中学习各应用的常规响度，并分别调高或调低音量，使它们在中间水平趋于一致。\n\n学习过程跨越数分钟，非常平稳，不会因一首安静的歌或一段爆棚场景而误判；每个应用需累计监听满 2 分钟后才会开始调整，且音量变化会缓慢平滑过渡。至少需要两个应用才能相互参照，最大调整范围为降低 15 dB 至提高 6 dB。\n\n在下方手动设定过音量的应用会保留你的设置。在这里删除应用即可重新学习，或将其排除。本功能仅在有音频播放时通过 Shell 权限读取各应用电平。</string>
+    <string name="ui_app_volume_add" formatted="false">添加应用</string>
+    <string name="ui_app_volume_choose" formatted="false">选择哪个应用？</string>
+    <string name="ui_app_volume_detail" formatted="false">相对其他应用单独调低或调高某个应用的音量，例如把比音乐更响的游戏音量压低。</string>
+    <string name="ui_app_volume_failed">无法设置应用音量：%1$s</string>
+    <string name="ui_app_volume_muted" formatted="false">已静音</string>
+    <string name="ui_app_volume_remove" formatted="false">移除</string>
+    <string name="help_app_volume_body" formatted="false">为每个应用单独设置播放音量（从静音到原音量的两倍），方便把太响的应用压低，或把偏轻的应用提亮。\n\n调低音量时，由 Android 原生降低该应用音量（类似来通知时压低音乐）；调高音量时，则仅对该应用叠加响度增强效果，并配有限幅器防止爆音失真。两种方式都不会增加延迟，也不会录制任何音频。\n\n部分游戏走低延迟通路，系统音效无法介入，因此这类应用只能调低音量而无法调高。未添加的应用按默认音量播放；移除应用或关闭 Eigentone 后，均会恢复其原有音量。\n\n此功能需要 Shell 权限。</string>
+    <string name="ui_codec" formatted="false">编码格式</string>
+    <string name="ui_codec_automatic" formatted="false">自动</string>
+    <string name="ui_codec_needs_shell" formatted="false">需要运行 Shell 权限以读取或设置编码格式。</string>
+    <string name="ui_codec_failed">无法切换编码格式：%1$s</string>
+    <string name="ui_codec_not_offered">已选择 %1$s，但当前耳机未提供该编码。通常需要在耳机配套 App 中先开启它。</string>
+    <string name="ui_codec_kept">Android 仍保持使用 %1$s。部分手机需先在蓝牙设置中点击该耳机旁的齿轮图标并开启高清音频后，才允许切换至 %2$s。</string>
+    <string name="breakup_channel" formatted="false">蓝牙音频卡顿</string>
+    <string name="breakup_channel_description" formatted="false">当在 Eigentone 中选择的 LDAC 音质持续卡顿断音时，每次连接仅静默提醒一次。</string>
+    <string name="breakup_body">%1$s 连接更稳定，但细节略少。</string>
+    <string name="breakup_switch">切换至 %1$s</string>
+    <string name="ui_codec_breaking_up">过去 1 分钟内卡顿断音 %1$d 次</string>
+    <string name="ui_codec_breaking_up_step">点击切换至 %1$s，连接更稳定。</string>
+    <string name="ui_codec_breaking_up_closer" formatted="false">让手机离耳机近一些、不要放在口袋里通常会有改善，远离信号拥挤的 Wi-Fi 环境也有帮助。</string>
+    <string name="help_breakups_title" formatted="false">卡顿断音</string>
+    <string name="help_breakups_body" formatted="false">蓝牙系统会统计每次声音断续，也就是未能及时送达耳机的数据包次数。打开此标签页时，Eigentone 会每 10 秒通过 Shell 权限读取一次计数，若 1 分钟内断音达到 3 次及以上便会发出提示。\n\n如果你在此指定了 LDAC 音质，播放音频期间应用还会每 30 秒检测一次，每次连接最多发送一条静默通知，附带一键切换至更稳定档位的按钮。你可以在 Android 通知设置中的“蓝牙音频卡顿”里关闭此提醒。\n\n较低的 LDAC 码率每秒传输的数据更少，因此抗干扰更强、连接更稳。距离过远、装在口袋里或身体遮挡，以及周边 Wi-Fi 干扰严重，都更容易导致断音。</string>
+    <string name="ui_codec_khz">%1$s kHz</string>
+    <string name="ui_codec_bits">%1$d-bit</string>
+    <string name="ui_codec_kbps">%1$d kbps</string>
+    <string name="ui_ldac_quality" formatted="false">LDAC 音质</string>
+    <string name="ui_ldac_best" formatted="false">最佳音质</string>
+    <string name="ui_ldac_balanced" formatted="false">均衡</string>
+    <string name="ui_ldac_stable" formatted="false">稳定连接</string>
+    <string name="ui_ldac_adaptive" formatted="false">自适应</string>
+    <string name="ui_ldac_best_detail" formatted="false">990 kbps，细节最丰富。手机距离较远或放在口袋时可能断音。</string>
+    <string name="ui_ldac_balanced_detail" formatted="false">660 kbps，兼顾音质细节与连接稳定。</string>
+    <string name="ui_ldac_stable_detail" formatted="false">330 kbps，连接最稳定，但细节表现不如 AAC。</string>
+    <string name="ui_ldac_adaptive_detail" formatted="false">Android 会随信号质量在 990 至 330 kbps 间动态切换，但经常停留在低码率。</string>
+    <string name="help_codec_body" formatted="false">决定音频经蓝牙传输时的打包方式。耳机会上报自己支持的编码，由 Android 从中选择。“自动”表示交由系统决定；在此手动指定后，会为该副耳机记住并在每次连接时自动请求。\n\n当耳机支持时，LDAC 能保留最丰富的细节（部分耳机需先在配套 App 中开启）。AAC 在大多数手机上表现良好，而 SBC 是所有耳机都支持的基础编码。\n\n此功能需要 Shell 权限，否则 Android 仅允许在开发者选项中更改。</string>
+    <string name="help_ldac_body" formatted="false">控制 LDAC 每秒传输的数据量。码率越高细节越丰富，但对信号要求也越高，距离较远或放在口袋时容易断音。Android 默认的自适应模式会随连接波动，且常落回最低档，因此手动锁定更高档位往往音质更好。该设置会为此副耳机单独保存。</string>
+    <string name="ui_crossfeed" formatted="false">交叉馈送</string>
+    <string name="ui_crossfeed_off_detail" formatted="false">柔化耳机上极偏一侧的声像，呈现类似音箱的自然听感。需要 Shell 权限。</string>
+    <string name="ui_crossfeed_needs_shell" formatted="false">需要运行 Shell 权限。</string>
+    <string name="ui_crossfeed_on" formatted="false">正在通过 Shell 权限运行交叉馈送，会给媒体增加约 90 ms 延迟。</string>
+    <string name="ui_crossfeed_speaker" formatted="false">已开启，但此功能专为耳机设计，扬声器的声音本身就会同时传入双耳。</string>
+    <string name="ui_crossfeed_mono" formatted="false">完全单声道时自动关闭，因为双耳听到的声音已经完全相同。</string>
+    <string name="ui_crossfeed_failed">交叉馈送未能启动：%1$s</string>
+    <string name="ui_studio" formatted="false">空间声场</string>
+    <string name="ui_studio_response" formatted="false">脉冲响应</string>
+    <string name="ui_studio_none" formatted="false">无</string>
+    <string name="ui_studio_cat_real" formatted="false">真实空间</string>
+    <string name="ui_studio_cat_real_detail" formatted="false">实地录制的房间、酒吧、车站等空间声学</string>
+    <string name="ui_studio_cat_churches" formatted="false">教堂</string>
+    <string name="ui_studio_cat_churches_detail" formatted="false">实地录制的哥特式礼拜堂与意大利教堂</string>
+    <string name="ui_studio_source_mit">由 MIT McDermott 实验室录制，CC BY 4.0。%1$s</string>
+    <string name="ui_studio_source_aachen">由亚琛应用技术大学（FH Aachen）录制，CC BY 4.0。%1$s</string>
+    <string name="ui_studio_source_cremona">ChurchIR，由米兰理工大学录制，CC BY 4.0。%1$s</string>
+    <string name="ui_real_small_bathroom" formatted="false">小浴室</string>
+    <string name="ui_real_small_bathroom_detail" formatted="false">满墙瓷砖，紧凑贴耳。</string>
+    <string name="ui_real_big_living_room" formatted="false">大客厅</string>
+    <string name="ui_real_big_living_room_detail" formatted="false">陈设齐全的宽敞居家客厅。</string>
+    <string name="ui_real_log_cabin" formatted="false">木屋</string>
+    <string name="ui_real_log_cabin_detail" formatted="false">A 字形原木小屋，温暖木质声感。</string>
+    <string name="ui_real_basement" formatted="false">地下室</string>
+    <string name="ui_real_basement_detail" formatted="false">储藏地下室，低矮而带有箱体共鸣。</string>
+    <string name="ui_real_home_garage" formatted="false">车库</string>
+    <string name="ui_real_home_garage_detail" formatted="false">郊区家用车库，空旷硬朗。</string>
+    <string name="ui_real_car" formatted="false">车厢</string>
+    <string name="ui_real_car_detail" formatted="false">汽车内部，近场且吸音明显。</string>
+    <string name="ui_real_coffee_shop" formatted="false">咖啡馆</string>
+    <string name="ui_real_coffee_shop_detail" formatted="false">热闹的咖啡厅空间。</string>
+    <string name="ui_real_wine_bar" formatted="false">红酒吧</string>
+    <string name="ui_real_wine_bar_detail" formatted="false">小巧酒吧，柔和而贴近。</string>
+    <string name="ui_real_sports_bar" formatted="false">运动酒吧</string>
+    <string name="ui_real_sports_bar_detail" formatted="false">宽敞但层高较低的酒吧大厅。</string>
+    <string name="ui_real_billiards_room" formatted="false">台球室</string>
+    <string name="ui_real_billiards_room_detail" formatted="false">硬质墙面的娱乐室。</string>
+    <string name="ui_real_bookstore" formatted="false">书店</string>
+    <string name="ui_real_bookstore_detail" formatted="false">满排书架吸收了大部分回声。</string>
+    <string name="ui_real_public_library" formatted="false">公共图书馆</string>
+    <string name="ui_real_public_library_detail" formatted="false">波士顿公共图书馆，挑高而沉静。</string>
+    <string name="ui_real_art_gallery" formatted="false">美术馆</string>
+    <string name="ui_real_art_gallery_detail" formatted="false">素面展墙，泛音灵动。</string>
+    <string name="ui_real_drama_studio" formatted="false">戏剧排练厅</string>
+    <string name="ui_real_drama_studio_detail" formatted="false">MIT 戏剧排练室。</string>
+    <string name="ui_real_auditorium" formatted="false">礼堂</string>
+    <string name="ui_real_auditorium_detail" formatted="false">阶梯式座位的报告厅。</string>
+    <string name="ui_real_cinema" formatted="false">电影院</string>
+    <string name="ui_real_cinema_detail" formatted="false">专为电影声效做了吸音处理的影厅。</string>
+    <string name="ui_real_hotel_ballroom" formatted="false">酒店宴会厅</string>
+    <string name="ui_real_hotel_ballroom_detail" formatted="false">铺有地毯的大型多功能厅。</string>
+    <string name="ui_real_atrium" formatted="false">中庭</string>
+    <string name="ui_real_atrium_detail" formatted="false">MIT 高挑开阔的中庭大厅。</string>
+    <string name="ui_real_long_corridor" formatted="false">长廊</string>
+    <string name="ui_real_long_corridor_detail" formatted="false">MIT 无限长廊（Infinite Corridor）。</string>
+    <string name="ui_real_school_stairwell" formatted="false">学校楼梯间</string>
+    <string name="ui_real_school_stairwell_detail" formatted="false">墙面坚硬，回响清晰。</string>
+    <string name="ui_real_stairwell" formatted="false">楼梯间</string>
+    <string name="ui_real_stairwell_detail" formatted="false">高挑坚硬，余韵悠长。</string>
+    <string name="ui_real_school_gym" formatted="false">学校体育馆</string>
+    <string name="ui_real_school_gym_detail" formatted="false">宽敞而坚硬的体育馆。</string>
+    <string name="ui_real_swimming_pool" formatted="false">游泳馆</string>
+    <string name="ui_real_swimming_pool_detail" formatted="false">水面与瓷砖交织，声感明亮。</string>
+    <string name="ui_real_supermarket" formatted="false">超市</string>
+    <string name="ui_real_supermarket_detail" formatted="false">宽阔低矮，陈列着货架。</string>
+    <string name="ui_real_food_court" formatted="false">美食广场</string>
+    <string name="ui_real_food_court_detail" formatted="false">购物中心的美食广场。</string>
+    <string name="ui_real_train_station" formatted="false">火车站</string>
+    <string name="ui_real_train_station_detail" formatted="false">波士顿南站候车大厅，宏大且回声充沛。</string>
+    <string name="ui_real_subway_station" formatted="false">地铁站</string>
+    <string name="ui_real_subway_station_detail" formatted="false">波士顿公园街站，狭长而坚硬。</string>
+    <string name="ui_real_small_subway_station" formatted="false">小型地铁站</string>
+    <string name="ui_real_small_subway_station_detail" formatted="false">剑桥中央广场站。</string>
+    <string name="ui_real_subway_train" formatted="false">地铁车厢</string>
+    <string name="ui_real_subway_train_detail" formatted="false">行驶中的列车车厢内部。</string>
+    <string name="ui_real_tram_shelter" formatted="false">电车候车亭</string>
+    <string name="ui_real_tram_shelter_detail" formatted="false">户外的小型玻璃候车亭。</string>
+    <string name="ui_real_forest" formatted="false">森林</string>
+    <string name="ui_real_forest_detail" formatted="false">户外林间，几乎没有回声。</string>
+    <string name="ui_real_church_front" formatted="false">教堂前排长椅</string>
+    <string name="ui_real_church_front_detail" formatted="false">意大利克雷莫纳圣马切利诺与圣彼得教堂，距舞台音箱 7 米。</string>
+    <string name="ui_real_church_middle" formatted="false">教堂中排长椅</string>
+    <string name="ui_real_church_middle_detail" formatted="false">同一座教堂，向后 15 米处。</string>
+    <string name="ui_real_church_back" formatted="false">教堂后排长椅</string>
+    <string name="ui_real_church_back_detail" formatted="false">同一座教堂，向后 26 米处，以教堂空间混响为主。</string>
+    <string name="ui_real_chapel_nave" formatted="false">哥特式礼拜堂中殿</string>
+    <string name="ui_real_chapel_nave_detail" formatted="false">亚琛大教堂圣尼古拉斯礼拜堂，主殿听感，石质混响超过 4 秒。</string>
+    <string name="ui_real_chapel_aisle" formatted="false">哥特式礼拜堂侧廊</string>
+    <string name="ui_real_chapel_aisle_detail" formatted="false">同一座礼拜堂，侧廊听感。</string>
+    <string name="ui_real_chapel_gallery" formatted="false">哥特式礼拜堂楼座</string>
+    <string name="ui_real_chapel_gallery_detail" formatted="false">同一座礼拜堂，上层楼座听感。</string>
+    <string name="ui_studio_library" formatted="false">声场库</string>
+    <string name="ui_studio_search_hint" formatted="false">音乐厅、录音棚、音箱…</string>
+    <string name="ui_studio_design" formatted="false">自定义房间</string>
+    <string name="ui_studio_adjust" formatted="false">调整此房间</string>
+    <string name="ui_studio_mix" formatted="false">干湿比</string>
+    <string name="ui_studio_save_room" formatted="false">保存为我的房间</string>
+    <string name="ui_studio_room_name_hint" formatted="false">名称</string>
+    <string name="ui_studio_your_design" formatted="false">自定义设计</string>
+    <string name="ui_studio_nothing_here" formatted="false">这里还没有内容。</string>
+    <string name="ui_studio_file_detail" formatted="false">从 WAV 文件加载。</string>
+    <string name="ui_studio_speakers_room_detail" formatted="false">经声学处理房间内的监听音箱，由人工头实地录制。</string>
+    <string name="ui_studio_speakers_near_detail" formatted="false">同一对监听音箱，仅保留直达声。</string>
+    <string name="ui_studio_cat_speakers" formatted="false">音箱</string>
+    <string name="ui_studio_cat_speakers_detail" formatted="false">实地录制的真实音箱听感，专为耳机打造</string>
+    <string name="ui_studio_cat_small" formatted="false">小型房间</string>
+    <string name="ui_studio_cat_small_detail" formatted="false">录音间、卧室、浴室</string>
+    <string name="ui_studio_cat_medium" formatted="false">中型房间</string>
+    <string name="ui_studio_cat_medium_detail" formatted="false">俱乐部、教室、录音室</string>
+    <string name="ui_studio_cat_large" formatted="false">大型空间</string>
+    <string name="ui_studio_cat_large_detail" formatted="false">音乐厅、教堂、体育馆</string>
+    <string name="ui_studio_cat_your_rooms" formatted="false">我的房间</string>
+    <string name="ui_studio_cat_your_rooms_detail" formatted="false">你自行设计的房间</string>
+    <string name="ui_studio_cat_your_files" formatted="false">我的文件</string>
+    <string name="ui_studio_cat_your_files_detail" formatted="false">你加载的脉冲响应文件</string>
+    <string name="ui_room_figures">%1$s 米，%2$s 秒混响。</string>
+    <string name="ui_room_size" formatted="false">房间尺寸</string>
+    <string name="ui_room_decay" formatted="false">混响时间</string>
+    <string name="ui_room_brightness" formatted="false">明亮度</string>
+    <string name="ui_room_distance" formatted="false">音箱距离</string>
+    <string name="ui_room_spread" formatted="false">音箱夹角</string>
+    <string name="help_room_design_body" formatted="false">Eigentone 会根据这些参数构建虚拟房间：前方摆放一对音箱的矩形空间。“房间尺寸”指房间最长的边长；“混响时间”是声音衰减消散所需的时间；“明亮度”反映墙面硬度，因为软质表面会吸收回声中的高频；“音箱距离”让你远离音箱，听到更多房间混响、更少直达声；“音箱夹角”控制两只音箱之间的张开角度。松开滑块后即可听到改动效果。保存房间后，可在“我的房间”中随时找到。</string>
+    <string name="ui_studio_open_library" formatted="false">打开声场库</string>
+    <string name="ui_room_vocal_booth" formatted="false">人声录音间</string>
+    <string name="ui_room_vocal_booth_detail" formatted="false">小巧且覆满吸音棉，几乎全干，宛如专业录音棚隔间。</string>
+    <string name="ui_room_bedroom" formatted="false">卧室</string>
+    <string name="ui_room_bedroom_detail" formatted="false">摆有家具的小房间，柔和贴耳。</string>
+    <string name="ui_room_home_studio" formatted="false">家庭工作室</string>
+    <string name="ui_room_home_studio_detail" formatted="false">经过声学处理的小房间，混响短促均匀。</string>
+    <string name="ui_room_living_room" formatted="false">客厅</string>
+    <string name="ui_room_living_room_detail" formatted="false">配有沙发与地毯，宛如居家聆听。</string>
+    <string name="ui_room_kitchen" formatted="false">厨房</string>
+    <string name="ui_room_kitchen_detail" formatted="false">硬质表面，清亮短促的回响。</string>
+    <string name="ui_room_bathroom" formatted="false">浴室</string>
+    <string name="ui_room_bathroom_detail" formatted="false">四周瓷砖，明亮且回声明显。</string>
+    <string name="ui_room_rehearsal_room" formatted="false">排练室</string>
+    <string name="ui_room_rehearsal_room_detail" formatted="false">做过一定吸音处理的乐队排练房。</string>
+    <string name="ui_room_classroom" formatted="false">教室</string>
+    <string name="ui_room_classroom_detail" formatted="false">普通房间，带有适度回声。</string>
+    <string name="ui_room_jazz_club" formatted="false">爵士俱乐部</string>
+    <string name="ui_room_jazz_club_detail" formatted="false">温暖且层高较低的演艺酒吧。</string>
+    <string name="ui_room_live_room" formatted="false">录音棚大录间</string>
+    <string name="ui_room_live_room_detail" formatted="false">宽敞的录音大厅，开阔且富有活力。</string>
+    <string name="ui_room_garage" formatted="false">车库</string>
+    <string name="ui_room_garage_detail" formatted="false">裸露混凝土墙面，紧凑而有箱体共鸣。</string>
+    <string name="ui_room_stairwell" formatted="false">楼梯间</string>
+    <string name="ui_room_stairwell_detail" formatted="false">狭长坚硬，余韵悠长。</string>
+    <string name="ui_room_recital_hall" formatted="false">独奏厅</string>
+    <string name="ui_room_recital_hall_detail" formatted="false">适合室内乐的小型音乐厅。</string>
+    <string name="ui_room_opera_house" formatted="false">歌剧院</string>
+    <string name="ui_room_opera_house_detail" formatted="false">大型剧场，声学偏向干爽以便人声唱词清晰传递。</string>
+    <string name="ui_room_concert_hall" formatted="false">音乐厅</string>
+    <string name="ui_room_concert_hall_detail" formatted="false">宏大的演奏大厅，混响尾音饱满丰润。</string>
+    <string name="ui_room_sports_hall" formatted="false">体育馆</string>
+    <string name="ui_room_sports_hall_detail" formatted="false">硕大的硬质空间，明亮且回声充沛。</string>
+    <string name="ui_room_church" formatted="false">教堂</string>
+    <string name="ui_room_church_detail" formatted="false">石质穹顶与高挑空间，尾音绵长柔和。</string>
+    <string name="ui_room_car_park" formatted="false">停车场</string>
+    <string name="ui_room_car_park_detail" formatted="false">混凝土地面，空旷且回声明显。</string>
+    <string name="ui_room_arena" formatted="false">体育馆</string>
+    <string name="ui_room_arena_detail" formatted="false">宏大空间，声场深远开阔。</string>
+    <string name="ui_room_cathedral" formatted="false">大教堂</string>
+    <string name="ui_room_cathedral_detail" formatted="false">宏伟石质穹顶，拥有最长的混响尾音。</string>
+    <string name="ui_studio_speakers_room" formatted="false">房间内的音箱</string>
+    <string name="ui_studio_speakers_near" formatted="false">无房间反射音箱</string>
+    <string name="ui_studio_load" formatted="false">加载 WAV 文件…</string>
+    <string name="ui_studio_loading" formatted="false">正在读取文件…</string>
+    <string name="ui_studio_choose" formatted="false">在下方选择内置或自定义的房间与音箱。需要 Shell 权限。</string>
+    <string name="ui_studio_off_detail" formatted="false">已关闭。向上滑动即可试听下方的脉冲响应。</string>
+    <string name="ui_studio_on" formatted="false">正通过 Shell 权限应用脉冲响应播放。</string>
+    <string name="ui_studio_failed">声学空间启动失败：%1$s</string>
+    <string name="ui_studio_load_failed">无法加载该文件：%1$s</string>
+    <string name="ui_changes_studio" formatted="false">声学空间</string>
+    <string name="help_studio_body" formatted="false">让所有应用的媒体音频通过脉冲响应播放。脉冲响应记录了特定房间或一对音箱对声音的声学影响。加载房间脉冲可让音乐仿佛置身该空间；加载人工头录制的音箱脉冲则能让耳机听起来像面前的实体音箱，比交叉馈送更具临场感。设为 100% 时仅输出脉冲响应声音，调低则混入原始干声。输出电平已做响度匹配，开启时不会突然变响。该功能通过 Shell 权限运行，会为媒体增加约 100 ms 延迟，视频可能略微音画不同步。</string>
+    <string name="help_studio_response_body" formatted="false">Eigentone 内置了两个脉冲响应，均由约克大学为 SADIE II 数据库录制，采用人工头拾取左右各 45 度摆放的一对监听音箱。「房间内的音箱」保留了经过声学处理的房间反射声，「无房间反射音箱」仅保留音箱直达声。两者在耳机上均推荐设为 100%。你也可以加载自己的 WAV 文件（最多截取前 4 秒）。支持单声道、立体声、4 声道真立体声文件以及 HeSuVi 的 14 声道文件（取前置一对音箱）。免费资源可在 OpenAIR 曲库和 HeSuVi 下载包中获取。使用 REW 等工具生成的校准滤波器也同样适用（建议设为 100%）。加载的文件会保存在本机，可供任意预设调用。</string>
+    <string name="ui_video_in_sync" formatted="false">保持视频音画同步</string>
+    <string name="ui_video_in_sync_on" formatted="false">视频应用将跳过这些音效，保证音画同步。均衡器依然生效。</string>
+    <string name="ui_video_in_sync_off" formatted="false">视频应用也会启用这些音效，声音会略微滞后于画面。</string>
+    <string name="help_video_in_sync_body" formatted="false">声场宽度、交叉馈送、声学空间与混响会在应用输出声音后再进行处理，这会引入应用本身无法察觉的延迟。听音乐不受影响，但看视频时声音会落后于画面，连接蓝牙时尤为明显。\n\n开启后，YouTube、Netflix 和图库等视频应用将跳过上述音效以保持音画同步，均衡器及其他设置仍正常生效。启用单声道混合时该选项会暂时失效，因为听到左右两声道比同步更重要。</string>
+    <string name="ui_games_in_sync" formatted="false">保持游戏声画同步</string>
+    <string name="ui_games_in_sync_on" formatted="false">游戏将跳过这些音效，尽可能降低声音延迟。均衡器依然生效。</string>
+    <string name="ui_games_in_sync_off" formatted="false">游戏也会启用这些音效，声音会略微滞后。</string>
+    <string name="help_games_in_sync_body" formatted="false">游戏无法拖慢画面来迁就音频延迟，因此任何延迟都会直接表现为枪声或跳跃声慢半拍。开启后，游戏（包括系统识别为游戏的应用，以及任意应用标记为游戏类的音频）将跳过声场宽度、交叉馈送、声学空间与混响，均衡器及其他设置仍正常生效。启用单声道混合时该选项会暂时失效，因为听到左右两声道比同步更重要。</string>
+    <string name="help_crossfeed_body" formatted="false">使用耳机时，左右耳各自只能听到对应声道。在许多老录音中，极左或极右的声像定位会显得生硬且容易引起听觉疲劳；而音箱不会这样，因为双耳能同时听到两个音箱的声音。\n\n交叉馈送会将一侧的部分低频声音以不到一毫秒的微小延迟送入另一侧耳朵，模拟实体音箱的自然听感。人声、贝斯等居中声像不受影响，音色保持原样。数值越高，两侧声音越向中间聚拢。\n\n该功能需要 Shell 权限，会为媒体增加约 90 ms 延迟。通话、闹钟与通知音不受影响。设置会随预设一同保存。</string>
+    <string name="ui_mono_needs_access" formatted="false">需要 Shell 权限，Eigentone 可通过无线调试一次性完成配置。</string>
+    <string name="ui_mono_helper_stopped" formatted="false">Shell 权限已停止（手机重启后会如此）。重新启动即可使用此功能。</string>
+    <string name="ui_mono_blending" formatted="false">正在混合媒体音频（延迟约 90 ms）。通话、闹钟与通知音不受影响。</string>
+    <string name="ui_mono_blend_failed">混合启动失败：%1$s</string>
+    <string name="ui_mono_full" formatted="false">单声道</string>
+    <string name="help_shell_access_title" formatted="false">Shell 权限</string>
+    <string name="help_shell_access_body" formatted="false">Android 将部分能力（如混合其他应用的声音）限制为仅系统和开发者工具可用。Shell 权限让 Eigentone 无需 Root，即可通过无线调试使用这些能力，原理与 Shizuku 类似。\n\n配置方法：开启「开发者选项」，进入「无线调试」并点击「使用配对码配对设备」。Eigentone 会弹出通知供你输入配对码，随后启动一个轻量辅助进程。\n\n该辅助进程会像 Android 官方测试工具一样，向 Eigentone 临时授予三项 Shell 权限：一项用于重路由其他应用的音频，两项用于读取和切换蓝牙编解码器。只要 Eigentone 进程未退出，权限就会一直保留，因此声学空间、声场宽度、交叉馈送、单声道、混响、应用独立音量和编解码器在关闭无线调试后，无论连接 Wi-Fi 还是移动数据都可照常使用。配置完成后即可关闭无线调试。\n\n手机重启或更新 Eigentone 后，需要重新授权。连接 Wi-Fi 时，Eigentone 会自动打开无线调试约半分钟完成授权，然后自动关闭；如果无线调试原本就是你手动开启的，则会保持开启状态。辅助进程运行期间，编解码器页面还会显示 LDAC 的实时码率与丢包情况。\n\n首次启动时，它还会一次性授予 Eigentone 原本需要逐屏请求的权限，如通知、识别当前播放应用和后台运行等。这仅执行一次，你仍可随时手动关闭其中任意权限。\n\n该辅助进程仅用于音频混合和授予上述三项权限，且只响应本机上的 Eigentone（通过双方共享密钥校验），同时还会还原旧版本曾修改过的系统单声道或左右平衡设置。配对也会允许 Eigentone 开启无线调试，且仅用于重新授权。\n\n配对与启动需要连接 Wi-Fi。「忘记配对」会删除 Eigentone 的密钥，你也可以在「无线调试」的「已配对设备」中移除 Eigentone。</string>
+    <string name="shell_group_sound_title" formatted="false">音效</string>
+    <string name="shell_group_sound_body" formatted="false">为所有应用提供单声道混合、真实立体声宽度、交叉馈送、声学空间与混响。</string>
+    <string name="shell_group_apps_title" formatted="false">应用</string>
+    <string name="shell_group_apps_body" formatted="false">各应用独立音量、自动拉平不同应用的响度差异，以及游戏专属预设。</string>
+    <string name="shell_group_bluetooth_title" formatted="false">蓝牙</string>
+    <string name="shell_group_bluetooth_body" formatted="false">查看当前播放的编解码器、手动切换，并让 LDAC 保持最佳状态。</string>
+    <string name="shell_group_handy_title" formatted="false">便捷功能</string>
+    <string name="shell_group_handy_body" formatted="false">更精细的音量读取，以及一键授予 Eigentone 所需的全部权限。</string>
+    <string name="welcome_shell_title" formatted="false">通过 Shell 权限解锁更多功能</string>
+    <string name="welcome_shell_body" formatted="false">Android 将部分底层能力仅留给系统和开发者工具。只需通过无线调试配对一次，Eigentone 即可免 Root 使用这些功能。</string>
+    <string name="welcome_shell_note" formatted="false">可选项。需要开启开发者选项并连接 Wi-Fi。手机重启后会停止，连接同一 Wi-Fi 时 Eigentone 会自动重启。</string>
+    <string name="welcome_shell_done" formatted="false">Shell 权限运行中。</string>
+    <string name="welcome_shell_paired" formatted="false">已配对。需要时或在「设置」中即可启动 Shell 权限。</string>
+    <string name="welcome_shell_later" formatted="false">你也可以稍后在「设置」中的「Shell 权限」里配置。</string>
+    <string name="ui_app_volume_needs_shell" formatted="false">需要 Shell 权限处于运行状态。</string>
+    <string name="ui_app_playing_now">%1$s，正在播放</string>
+    <string name="ui_shell_access" formatted="false">Shell 权限</string>
+    <string name="ui_shell_not_paired" formatted="false">允许 Eigentone 混合左右声道，最高可设为纯单声道。通过无线调试配置一次即可。</string>
+    <string name="ui_shell_stopped" formatted="false">已配对，当前已停止（例如重启后）</string>
+    <string name="ui_shell_stopped_wifi" formatted="false">无线调试已关闭（Wi-Fi 断开或切换时 Android 会自动关闭）</string>
+    <string name="ui_shell_stopped_because">已配对，但已停止：%1$s</string>
+    <string name="ui_shell_starting" formatted="false">正在启动 Shell 权限…</string>
+    <string name="ui_shell_running" formatted="false">连接 Wi-Fi 期间持续运行</string>
+    <string name="ui_shell_running_stage" formatted="false">运行中。即使关闭无线调试，所有功能依然可用</string>
+    <string name="ui_shell_stopped_stage" formatted="false">未运行，当前无需启动。声学空间、声场宽度、单声道、应用音量与编解码器无需常驻即可工作，Eigentone 仅在重启或更新后短暂运行以重新授权</string>
+    <string name="ui_open_stereo_settings" formatted="false">打开立体声设置</string>
+    <string name="ui_uses_shell" formatted="false">使用 Shell 权限。</string>
+    <string name="ui_fold_appearance" formatted="false">主题与配色</string>
+    <string name="ui_fold_accessibility" formatted="false">字号、对比度、大号控件与振动</string>
+    <string name="ui_fold_engine" formatted="false">音频路由、精度、延迟与自动启动</string>
+    <string name="ui_fold_help" formatted="false">导览、欢迎页、指南与重置</string>
+    <string name="ui_fold_open_source" formatted="false">源代码与开源许可</string>
+    <string name="ui_fold_status" formatted="false">查看均衡器当前运行状态</string>
+    <string name="ui_fold_shell" formatted="false">配置方法与解锁功能</string>
+    <string name="ui_fold_app_volume" formatted="false">独立调节各应用音量与响度拉平</string>
+    <string name="ui_fold_troubleshooting" formatted="false">当均衡器未对某个应用生效时</string>
+    <string name="ui_open_shell_access" formatted="false">打开 Shell 权限设置</string>
+    <string name="ui_shell_allow_all" formatted="false">一键授予 Eigentone 所需权限</string>
+    <string name="ui_shell_allow_all_failed">部分权限未能授予：%1$s</string>
+    <string name="ui_shell_set_up" formatted="false">配置 Shell 权限</string>
+    <string name="ui_shell_start" formatted="false">启动 Shell 权限</string>
+    <string name="ui_shell_forget" formatted="false">忘记配对</string>
+    <string name="ui_shell_forget_title" formatted="false">忘记 Shell 权限配对？</string>
+    <string name="ui_shell_forget_body" formatted="false">Eigentone 将停止辅助进程并删除密钥，单声道与声道混合功能将停用，直至重新配对。你也可以在「无线调试」的「已配对设备」中移除 Eigentone。</string>
+    <string name="ui_mono_off_detail" formatted="false">混合左右声道，最高可设为纯单声道。需要一次性配置 Shell 权限。</string>
+    <string name="ui_mono_not_running" formatted="false">Shizuku 未运行。请在 Shizuku 应用中启动。无 Root 环境下每次重启手机后都需要重新启动。</string>
+    <string name="ui_mono_not_allowed" formatted="false">需要先在 Shizuku 中授权 Eigentone。</string>
+    <string name="ui_mono_denied" formatted="false">Shizuku 已拒绝 Eigentone 的权限请求。请在 Shizuku 的应用列表中重新允许。</string>
+    <string name="ui_mono_paused" formatted="false">Eigentone 处于直通、关闭或听力测试状态时暂停生效。</string>
+    <string name="ui_mono_already_on" formatted="false">Android 系统的「单声道音频」已开启，Eigentone 将保持系统原状。</string>
+    <string name="ui_mono_left_on" formatted="false">Android 系统的「单声道音频」仍处于先前开启的状态。Eigentone 将在下次运行 Shell 权限时自动关闭它。</string>
+    <string name="ui_mono_open_shizuku" formatted="false">打开 Shizuku</string>
+    <string name="ui_mono_allow" formatted="false">在 Shizuku 中授权</string>
+    <string name="ui_mono_open_accessibility" formatted="false">在无障碍设置中关闭</string>
+    <string name="help_strength_body" formatted="false">整体增强或减弱当前预设对音色的调整幅度。100% 为保存时的原样，0% 为平直无调节，150% 则进一步放大效果。若觉得调音过重，用此项柔和减弱非常方便。虚拟环绕、前级增益与高低通滤波不受影响。</string>
+    <string name="help_strength_title" formatted="false">预设强度</string>
+    <string name="help_surround_body" formatted="false">调用手机自带音效让声场显得比头部更宽广。它不会追踪头部转动，也不会生成真实环绕声道。数值过高可能导致人声居中感变弱。设置会随预设一同保存。</string>
+    <string name="help_surround_title" formatted="false">虚拟环绕</string>
+    <string name="help_sweep_body" formatted="false">播放一段由低到高平滑上升的扫频音。标记声音突然突出或几乎消失的位置，Eigentone 会在对应频点添加窄带滤波器。它反映的是你双耳的实际听感，并非仪器测量。扫频也能暴露日常听歌时不易察觉的共振与异响。如果移动的音调不好判断，可暂停并与附近频点对比。</string>
+    <string name="help_sweep_hear_eq_body" formatted="false">关闭时可听见未经过均衡器的耳机原声，最适合用来找频响问题；开启时可检验当前调音（包括你刚添加的滤波器）的改善效果。</string>
+    <string name="help_sweep_hear_eq_title" formatted="false">通过当前均衡器试听</string>
+    <string name="help_sweep_level_body" formatted="false">测试音在经过手机音量调节前的输出电平。它设有上限保护，在正常音量下保持温和不刺耳。</string>
+    <string name="help_sweep_level_title" formatted="false">测试音电平</string>
+    <string name="help_sweep_title" formatted="false">频率扫描</string>
+    <string name="help_system_surround_body" formatted="false">将 Eigentone 的立体声宽度替换为手机内置的虚拟环绕效果。效果更强，但因机型而异且可能带来音染。Android 已弃用该接口，未来系统更新可能会移除它。如果手机不支持，将自动回退到立体声宽度。</string>
+    <string name="help_system_surround_title" formatted="false">手机虚拟环绕</string>
+    <string name="help_treble_body" formatted="false">提升或衰减约 8 kHz 以上的高频。保存或更新预设时会一并保存。</string>
+    <string name="help_treble_title" formatted="false">高频</string>
+    <string name="help_tuner_bass_body" formatted="false">在校准曲线的基础上增减低频量感。</string>
+    <string name="help_tuner_bass_title" formatted="false">低频</string>
+    <string name="help_tuner_body" formatted="false">按个人口味微调此预设的校准效果，支持实时前后对比。标准校准追求中性平直，但未必最合你耳。</string>
+    <string name="help_tuner_title" formatted="false">微调校准</string>
+    <string name="help_tuner_treble_body" formatted="false">在校准曲线的基础上增减高频明亮度。</string>
+    <string name="help_tuner_treble_title" formatted="false">高频</string>
+    <string name="help_update_body" formatted="false">用你刚刚所做的修改覆盖已保存的预设。</string>
+    <string name="help_update_title" formatted="false">更新预设</string>
+    <string name="help_vocals_body" formatted="false">提升或衰减 2.5 kHz 附近的频段，这是人声和许多乐器最容易凸显的区域。设置会随预设一同保存。</string>
+    <string name="help_vocals_title" formatted="false">人声</string>
+    <string name="ui_a_correction_aims_for_a_neutral_sound_wh" formatted="false">标准校准追求中性平直的声音，但这未必是你最喜欢的听感。可以适当降低校准强度，或补回一些低频与高频。</string>
+    <string name="ui_a_guided_test_that_finds_peaks_and_dips" formatted="false">回答几个问题，自动为你找出频响峰谷</string>
+    <string name="ui_a_headphone_correction_evens_out_your_mo" formatted="false">耳机校准会先拉平你这款耳机的固有频响，让后续调音从均衡的基准起步。最后你可以将其与当前的听感做对比。</string>
+    <string name="ui_a_short_guided_listening_test" formatted="false">简短的引导式听音测试</string>
+    <string name="ui_a_tone_climbs_from_deep_bass_to_high_tre" formatted="false">测试音会从极低频一路爬升至极高频。理想情况下响度应大致平稳，请在声音突然冒头或几乎听不见的位置做标记。请保持较低音量，如有任何不适请立即停止。</string>
+    <string name="ui_adapt_to_volume" formatted="false">随音量自适应</string>
+    <string name="ui_add" formatted="false">添加</string>
+    <string name="ui_add_a_shared_sound" formatted="false">添加分享的调音</string>
+    <string name="ui_add_and_manage" formatted="false">添加与管理</string>
+    <string name="ui_add_filter" formatted="false">添加滤波器</string>
+    <string name="ui_add_to_my_sound" formatted="false">添加到我的调音</string>
+    <string name="ui_after_you_hear_one_the_next_is_quieter_s" formatted="false">每听见一次，下一次测试音就会更轻，因此声音变得极其微弱甚至消失都属正常。请如实作答，不要靠猜。</string>
+    <string name="ui_allow_background_use" formatted="false">允许后台运行</string>
+    <string name="ui_allow_per_app_presets" formatted="false">启用分应用预设</string>
+    <string name="ui_amount" formatted="false">强度</string>
+    <string name="ui_media_restricted" formatted="false">对于从安装包直接安装的应用，Android 会限制此权限。只需两步即可开启。</string>
+    <string name="ui_media_restricted_step1" formatted="false">允许受限制的设置</string>
+    <string name="ui_media_restricted_where" formatted="false">在「应用信息」右上角 ⋮ 菜单中</string>
+    <string name="ui_media_restricted_where_xiaomi" formatted="false">在「应用信息」页面最底部</string>
+    <string name="ui_media_restricted_step2" formatted="false">开启 Eigentone</string>
+    <string name="ui_media_restricted_step2_where" formatted="false">在「通知使用权」中</string>
+    <string name="ui_media_restricted_missing" formatted="false">如果「应用信息」中尚未出现该选项，请先尝试执行第 2 步，再返回第 1 步。</string>
+    <string name="ui_strip_media_restricted" formatted="false">Android 会对安装包安装的应用限制此权限。点击进入「应用信息」允许受限制的设置，再到「通知使用权」中开启 Eigentone。</string>
+    <string name="ui_android_lists_this_under_notification_ac" formatted="false">Android 将此项归类在「通知使用权」下，Eigentone 仅用来识别当前正在播放的应用。</string>
+    <string name="ui_any_sound" formatted="false">任意声音</string>
+    <string name="ui_assigned_preset" formatted="false">指定预设</string>
+    <string name="ui_attack" formatted="false">起音</string>
+    <string name="ui_audio_route" formatted="false">音频路由</string>
+    <string name="ui_automatic_headroom" formatted="false">自动动态余量</string>
+    <string name="ui_back" formatted="false">返回</string>
+    <string name="ui_back_to_the_library" formatted="false">返回曲线库</string>
+    <string name="ui_back_up_presets" formatted="false">备份预设</string>
+    <string name="ui_balance" formatted="false">左右平衡</string>
+    <string name="ui_bands" formatted="false">频段</string>
+    <string name="ui_bass" formatted="false">低频</string>
+    <string name="ui_bass_to_mids" formatted="false">低频至中频</string>
+    <string name="ui_battery_optimisation_may_stop_the_eq_whe" formatted="false">电池优化可能会在锁屏时停止均衡器运行。</string>
+    <string name="ui_before_you_start" formatted="false">开始之前</string>
+    <string name="ui_blind_comparison" formatted="false">盲听对比</string>
+    <string name="ui_browse_by_sound" formatted="false">按听感浏览</string>
+    <string name="ui_browse_by_type" formatted="false">按类型浏览</string>
+    <string name="ui_builds_a_curve_for_how_you_hear" formatted="false">根据你的双耳听感生成专属曲线</string>
+    <string name="ui_bypass" formatted="false">直通</string>
+    <string name="ui_bypass_is_on_so_you_won_t_hear_the_chang" formatted="false">直通已开启，因此听不到任何变化。</string>
+    <string name="ui_bypassed" formatted="false">已直通</string>
+    <string name="ui_cancel" formatted="false">取消</string>
+    <string name="ui_changes" formatted="false">改动</string>
+    <string name="ui_clear" formatted="false">清除</string>
+    <string name="ui_clear_search" formatted="false">清除搜索</string>
+    <string name="ui_close" formatted="false">关闭</string>
+    <string name="ui_compare" formatted="false">对比</string>
+    <string name="ui_compare_two_sounds" formatted="false">对比两种调音</string>
+    <string name="ui_compare_two_versions_of_a_song_a_few_tim" formatted="false">反复对比同一首歌的两种版本，Eigentone 会根据你的偏好生成专属预设。</string>
+    <string name="ui_compressor" formatted="false">压缩器</string>
+    <string name="ui_delete_crash_report" formatted="false">删除崩溃报告</string>
+    <string name="ui_delete_filter" formatted="false">删除滤波器</string>
+    <string name="ui_delete_shape" formatted="false">删除曲线模板</string>
+    <string name="ui_discard" formatted="false">放弃</string>
+    <string name="ui_display" formatted="false">显示</string>
+    <string name="ui_done" formatted="false">完成</string>
+    <string name="ui_downloading" formatted="false">正在下载…</string>
+    <string name="ui_dynamics" formatted="false">音量</string>
+    <string name="ui_ear_correction" formatted="false">双耳校准</string>
+    <string name="ui_earbud_noise_mode" formatted="false">耳机降噪模式</string>
+    <string name="ui_edit_preset" formatted="false">编辑预设</string>
+    <string name="ui_eigentone" formatted="false">Eigentone</string>
+    <string name="ui_eigentone_crashed_recently_nothing_is_se" formatted="false">Eigentone 近期发生过崩溃。除非你主动发送，否则不会上传任何信息。</string>
+    <string name="ui_eigentone_is_off_so_both_will_sound_the" formatted="false">Eigentone 当前已关闭，开启前两者听起来会完全一样。</string>
+    <string name="ui_enabled" formatted="false">已启用</string>
+    <string name="ui_engine" formatted="false">引擎</string>
+    <string name="ui_export_eq_file" formatted="false">导出 EQ 文件</string>
+    <string name="ui_export_filters_file" formatted="false">导出滤波器文件</string>
+    <string name="ui_find_and_fix_peaks_in_your_headphones_by" formatted="false">手动拖动测试音，标记频响峰谷</string>
+    <string name="ui_find_headphones" formatted="false">查找耳机</string>
+    <string name="ui_find_my_headphones_first" formatted="false">先查找我的耳机</string>
+    <string name="ui_find_my_headphones_first_recommended" formatted="false">先查找我的耳机（推荐）</string>
+    <string name="ui_find_my_sound" formatted="false">寻找我的好声音</string>
+    <string name="ui_find_peaks_for_me" formatted="false">帮我查找频响峰谷</string>
+    <string name="ui_folder_optional" formatted="false">文件夹（可选）</string>
+    <string name="ui_frequency" formatted="false">频率</string>
+    <string name="ui_frequency_and_level" formatted="false">频率与电平</string>
+    <string name="ui_frequency_sweep" formatted="false">频率扫描</string>
+    <string name="ui_gain" formatted="false">增益</string>
+    <string name="ui_getting_the_best_sound" formatted="false">获得最佳音质</string>
+    <string name="ui_got_it" formatted="false">知道了</string>
+    <string name="ui_graphic" formatted="false">图形</string>
+    <string name="ui_graphic_eq" formatted="false">图形均衡器</string>
+    <string name="ui_headphone_correction" formatted="false">耳机校准</string>
+    <string name="ui_headphone_model" formatted="false">耳机型号</string>
+    <string name="ui_hear_before" formatted="false">试听原声</string>
+    <string name="ui_hear_through_my_eq" formatted="false">通过当前均衡器试听</string>
+    <string name="ui_hearing_before" formatted="false">正在试听原声</string>
+    <string name="ui_hearing_check" formatted="false">听力测试</string>
+    <string name="ui_help_and_reset" formatted="false">帮助与重置</string>
+    <string name="ui_higher_means_that_ear_needed_a_louder_to" formatted="false">位置越低表示该侧耳朵需要更响的测试音才能听见，与标准听力图一致。这仅对比你左右耳的相对差异，并非听力健康评估。</string>
+    <string name="ui_how_each_ear_heard" formatted="false">双耳听感对比</string>
+    <string name="ui_i_can_t_hear_a_difference" formatted="false">不太确定</string>
+    <string name="ui_i_didn_t_hear_it" formatted="false">没听见</string>
+    <string name="ui_i_heard_it" formatted="false">听见了</string>
+    <string name="ui_import_eq_file" formatted="false">导入 EQ 文件</string>
+    <string name="ui_is_the_new_sound_actually_better_than_wh" formatted="false">新调音真的比之前更好听吗？建议多换几首歌来回切换对比。保留原有听感也是完全合理的选择。</string>
+    <string name="ui_keep" formatted="false">保留</string>
+    <string name="ui_keep_what_i_had" formatted="false">保留原有调音</string>
+    <string name="ui_knee" formatted="false">拐点</string>
+    <string name="ui_level" formatted="false">电平</string>
+    <string name="ui_level_in_left_to_right_level_out_bottom" formatted="false">输入电平：从左到右；输出电平：从下到上。</string>
+    <string name="ui_level_matched_bypass" formatted="false">等响度直通</string>
+    <string name="ui_limiter" formatted="false">限幅器</string>
+    <string name="ui_limiter_threshold" formatted="false">限幅器阈值</string>
+    <string name="ui_loading_the_list" formatted="false">正在加载列表…</string>
+    <string name="ui_low_latency" formatted="false">低延迟</string>
+    <string name="ui_makeup" formatted="false">补偿增益</string>
+    <string name="ui_mids_to_treble" formatted="false">中频至高频</string>
+    <string name="ui_multiband_compressor" formatted="false">多段压缩器</string>
+    <string name="ui_name" formatted="false">名称</string>
+    <string name="ui_new_here_find_your_sound" formatted="false">初次使用？寻找你的好声音</string>
+    <string name="ui_new_shape" formatted="false">新建曲线模板</string>
+    <string name="ui_next_band" formatted="false">下一频段</string>
+    <string name="ui_next_filter" formatted="false">下一个滤波器</string>
+    <string name="ui_night_mode" formatted="false">夜间模式</string>
+    <string name="ui_night_mode_schedule" formatted="false">夜间模式定时</string>
+    <string name="ui_no_matches" formatted="false">无匹配结果。</string>
+    <string name="ui_no_presets_match_that" formatted="false">没有匹配的预设。</string>
+    <string name="ui_not_now" formatted="false">暂不</string>
+    <string name="ui_nothing_held_up_when_checked_twice_so_th" formatted="false">二次复核后没有需要修正的频点，因此无需添加滤波器。你的耳机听感已经很均衡，或差异细微到无需处理。</string>
+    <string name="ui_nothing_is_playing_start_your_music_app" formatted="false">当前没有音频播放。请先打开音乐应用开始播放，因为 Eigentone 仅处理正在播放的声音。</string>
+    <string name="ui_nothing_stood_out" formatted="false">没有明显突兀之处</string>
+    <string name="ui_one_last_comparison" formatted="false">最后一次对比</string>
+    <string name="ui_one_point_per_line_such_as_100_4_or_1_6k" formatted="false">每行输入一个频点，例如 100 +4 或 1.6k -2。可直接复制其他应用均衡器的数值来复刻，频点之间的电平会自动平滑插值。</string>
+    <string name="ui_only_save_it_to_your_shapes" formatted="false">仅保存到「我的曲线模板」</string>
+    <string name="ui_options" formatted="false">选项</string>
+    <string name="ui_parametric" formatted="false">参数</string>
+    <string name="ui_per_app_presets" formatted="false">分应用预设</string>
+    <string name="ui_play_a_song_you_know_well_and_keep_it_pl" formatted="false">• 播放一首你非常熟悉的歌曲，并保持播放。</string>
+    <string name="ui_play_again" formatted="false">重播一次</string>
+    <string name="ui_preamp" formatted="false">前级增益</string>
+    <string name="ui_preamp_held">自动动态余量已将电平压低至 %1$s，以防增益提升导致削波。将前级设得比此值更低才会听到变化，或在「设置」的「电平」中关闭自动动态余量。</string>
+    <string name="ui_preset_name" formatted="false">预设名称</string>
+    <string name="ui_preset_strength" formatted="false">预设强度</string>
+    <string name="ui_previous_band" formatted="false">上一频段</string>
+    <string name="ui_previous_filter" formatted="false">上一个滤波器</string>
+    <string name="ui_q" formatted="false">Q 值</string>
+    <string name="ui_ratio" formatted="false">压缩比</string>
+    <string name="ui_redo" formatted="false">重做</string>
+    <string name="ui_release" formatted="false">释放</string>
+    <string name="ui_remove" formatted="false">移除</string>
+    <string name="ui_remove_ear_correction" formatted="false">移除双耳校准</string>
+    <string name="ui_replace" formatted="false">替换</string>
+    <string name="ui_reset" formatted="false">重置</string>
+    <string name="ui_reset_sound_settings" formatted="false">重置音效设置？</string>
+    <string name="ui_reset_sound_settings_2" formatted="false">重置音效设置</string>
+    <string name="ui_reset_tone" formatted="false">重置音色</string>
+    <string name="ui_restore_presets" formatted="false">恢复预设</string>
+    <string name="ui_rock_muddy_podcast_bass_100" formatted="false">摇滚、发闷、播客、低频 100</string>
+    <string name="ui_save" formatted="false">保存</string>
+    <string name="ui_save_and_use" formatted="false">保存并使用</string>
+    <string name="ui_save_as_new" formatted="false">另存为新预设</string>
+    <string name="ui_save_my_faders" formatted="false">保存当前推子</string>
+    <string name="ui_scheduled_strength" formatted="false">定时强度</string>
+    <string name="ui_search_presets" formatted="false">搜索预设</string>
+    <string name="ui_selected" formatted="false">已选</string>
+    <string name="ui_set" formatted="false">设为</string>
+    <string name="ui_set_a_comfortable_volume_and_leave_it_th" formatted="false">• 调至舒适的音量并保持不变。</string>
+    <string name="ui_shapes" formatted="false">曲线模板</string>
+    <string name="ui_share_code" formatted="false">分享码</string>
+    <string name="ui_share_crash_report" formatted="false">分享崩溃报告</string>
+    <string name="ui_share_this_sound" formatted="false">分享此调音</string>
+    <string name="ui_smooth" formatted="false">平滑处理</string>
+    <string name="ui_space" formatted="false">空间</string>
+    <string name="ui_spectrum_analyser" formatted="false">频谱分析仪</string>
+    <string name="ui_start" formatted="false">开始</string>
+    <string name="ui_start_automatically" formatted="false">自动启动</string>
+    <string name="ui_start_comparing" formatted="false">开始对比</string>
+    <string name="ui_start_from" formatted="false">起点</string>
+    <string name="ui_status" formatted="false">状态</string>
+    <string name="ui_stop" formatted="false">停止</string>
+    <string name="ui_stop_and_undo" formatted="false">停止并撤销</string>
+    <string name="ui_strength" formatted="false">强度</string>
+    <string name="ui_switch_automatically" formatted="false">自动切换</string>
+    <string name="ui_switch_between_them_as_often_as_you_like" formatted="false">音乐播放期间可随时反复切换对比，两者已做等响度匹配。</string>
+    <string name="ui_switch_between_them_while_your_music_pla" formatted="false">音乐播放期间可自由切换对比。两者响度基本一致，避免某一方单纯因为更响而占优。</string>
+    <string name="ui_switch_instantly_with_an_optional_blind" formatted="false">即时切换，支持可选盲听测试</string>
+    <string name="ui_that_isn_t_a_valid_share_code" formatted="false">这不是有效的分享码。</string>
+    <string name="ui_that_s_a_lot_of_spots_for_a_single_pair" formatted="false">单副耳机标记的频点偏多，其中一部分可能只是人耳对不同音高的自然敏感度差异。请仔细对比，如果效果反而变差，可重新测试。</string>
+    <string name="ui_the_sound_goes_back_to_flat_your_saved_p" formatted="false">音效将恢复为平直，夜间模式、左右平衡、双耳校准和电平设置将被清除。已保存的预设、听力测试记录与输出设备选择会保留。</string>
+    <string name="ui_the_start_and_end_are_the_same_so_night" formatted="false">开始与结束时间相同，夜间模式不会开启。</string>
+    <string name="ui_these_narrow_filters_would_even_out_what" formatted="false">这些窄带滤波器将平滑你标记出的异常频点。请先播放音乐对比后再决定是否保留。</string>
+    <string name="ui_this_finds_what_you_hear_on_these_headph" formatted="false">此测试基于你在这副耳机上的实际听感，并非专业仪器测量。</string>
+    <string name="ui_this_is_what_you_preferred_with_this_mus" formatted="false">这是你结合当前曲目与这副耳机选出的偏好。换其他歌曲时听感可能有所不同，你随时可以重新测试。</string>
+    <string name="ui_this_isn_t_a_medical_hearing_test_and_ca" formatted="false">这不是医学听力测试，不能用于任何诊断。如果你担心自身听力状况，请咨询专业医生。</string>
+    <string name="ui_this_phone_wouldn_t_play_the_tone" formatted="false">此手机无法播放测试音。</string>
+    <string name="ui_threshold" formatted="false">阈值</string>
+    <string name="ui_tone" formatted="false">音色</string>
+    <string name="ui_tone_level" formatted="false">测试音电平</string>
+    <string name="ui_too_loud_here" formatted="false">这里太响</string>
+    <string name="ui_too_quiet_here" formatted="false">这里太轻</string>
+    <string name="ui_treble" formatted="false">高频</string>
+    <string name="ui_troubleshooting" formatted="false">故障排查</string>
+    <string name="ui_tune_correction" formatted="false">微调校准</string>
+    <string name="ui_type" formatted="false">类型</string>
+    <string name="ui_undo" formatted="false">撤销</string>
+    <string name="ui_use_less_of_it_or_add_bass_or_treble_bac" formatted="false">降低校准强度，或补回一些低频与高频</string>
+    <string name="ui_use_the_new_sound" formatted="false">使用新调音</string>
+    <string name="ui_use_the_phone_s_virtual_surround" formatted="false">手机虚拟环绕</string>
+    <string name="ui_use_this" formatted="false">使用此项</string>
+    <string name="ui_volume_leveller" formatted="false">响度平衡</string>
+    <string name="ui_what_you_found" formatted="false">检测结果</string>
+    <string name="ui_you_ll_compare_two_versions_of_your_musi" formatted="false">接下来你会分几轮对比同一段音乐的两种版本，选出你更喜欢的一个。全程约需两分钟，没有标准答案。</string>
+    <string name="ui_you_ll_hear_quiet_tones_in_one_ear_at_a" formatted="false">接下来每次会有一侧耳朵播放轻柔的测试音，请你反馈是否听见。全程约需 3 分钟，最终会生成一条温和的曲线，补偿你较不敏感的频段。</string>
+    <string name="ui_you_won_t_hear_this_while_eigentone_is_o" formatted="false">当 Eigentone 关闭或处于直通状态时，你将听不到此效果。</string>
+    <string name="ui_your_curve" formatted="false">你的曲线</string>
+    <string name="ui_your_headphones_may_have_their_own_eq" formatted="false">你的耳机可能自带内置均衡器</string>
+    <string name="ui_your_marks" formatted="false">你的标记</string>
+    <string name="ui_your_sound" formatted="false">你的调音</string>
+    <string name="ui_tab_eq" formatted="false">均衡器</string>
+    <string name="ui_tab_sound" formatted="false">音效</string>
+    <string name="ui_tab_presets" formatted="false">预设</string>
+    <string name="ui_tab_tune" formatted="false">调音</string>
+    <string name="ui_tab_system" formatted="false">设置</string>
+    <string name="ui_mode_cancelling" formatted="false">降噪</string>
+    <string name="ui_mode_transparency" formatted="false">通透</string>
+    <string name="ui_mode_off" formatted="false">关闭</string>
+    <string name="ui_route_auto" formatted="false">自动</string>
+    <string name="ui_route_global" formatted="false">全局</string>
+    <string name="ui_route_per_app" formatted="false">分应用</string>
+    <string name="ui_my_current_sound_2" formatted="false">我当前的调音：%1$s</string>
+    <string name="ui_which_do_you_prefer" formatted="false">你更喜欢哪一个？</string>
+    <string name="ui_the_buttons_are_in_a_random" formatted="false">按钮顺序已随机打乱，选完后会揭晓各自对应的调音。建议多换几首歌试听。</string>
+    <string name="ui_switch_back_and_forth_ideally_on" formatted="false">来回切换试听，最好多换几首歌对比。</string>
+    <string name="ui_i_prefer" formatted="false">我更喜欢 %1$s</string>
+    <string name="ui_use" formatted="false">使用 %1$s：%2$s</string>
+    <string name="ui_you_preferred" formatted="false">你更偏好 %1$s</string>
+    <string name="ui_the_other_one_was_a_single" formatted="false">另一个是 %1$s。单次选择可能存在偶然性，如果两者听起来很接近，不妨再测一次。</string>
+    <string name="ui_use_2" formatted="false">使用 %1$s</string>
+    <string name="ui_night_mode_is_on_so_it" formatted="false">夜间模式已开启，当前由夜间模式接管。</string>
+    <string name="ui_compress" formatted="false">压缩 %1$s</string>
+    <string name="ui_the_limiter_is_off_so_a" formatted="false">限幅器已关闭，过高的补偿增益可能导致失真。</string>
+    <string name="ui_timing_and_crossovers" formatted="false">时间参数与分频点</string>
+    <string name="ui_hide_timing_and_crossovers" formatted="false">隐藏时间参数与分频点</string>
+    <string name="ui_listening_on" formatted="false">• 当前试听设备：%1$s</string>
+    <string name="ui_my_current_sound_recommended" formatted="false">我当前的调音：%1$s（推荐）</string>
+    <string name="ui_question_of" formatted="false">第 %1$s 题，共 %2$s 题</string>
+    <string name="ui_play_version" formatted="false">播放版本 %1$s</string>
+    <string name="ui_tap_to_hear" formatted="false">点击试听</string>
+    <string name="ui_playing" formatted="false">播放中</string>
+    <string name="ui_new" formatted="false">新调音</string>
+    <string name="ui_changes_from" formatted="false">基于 %1$s 的改动</string>
+    <string name="ui_before" formatted="false">调节前</string>
+    <string name="ui_after" formatted="false">调节后</string>
+    <string name="ui_lower" formatted="false">降低 %1$s</string>
+    <string name="ui_raise" formatted="false">提高 %1$s</string>
+    <string name="ui_browse_all_shapes" formatted="false">浏览全部 %1$s 个曲线模板</string>
+    <string name="ui_wear_the_headphones_you_want_this" formatted="false">戴上你准备校准的耳机，并找一个安静的环境。</string>
+    <string name="ui_balance_true">仅针对 %1$s。直接设为 Android 系统左右平衡，零延迟作用于所有声音。</string>
+    <string name="ui_balance_android_set">仅针对 %1$s。Android 无障碍设置中也调整了左右平衡，两者会叠加生效。</string>
+    <string name="ui_balance_left_on" formatted="false">Android 系统的左右平衡仍保留着先前的偏移，会与此项叠加，直到下次运行 Shell 权限时自动归中。</string>
+    <string name="ui_balance_for_output" formatted="false">仅针对 %1$s。每个输出设备独立保存。</string>
+    <string name="ui_stack_app_presets" formatted="false">叠加至设备预设</string>
+    <string name="ui_stack_app_presets_on" formatted="false">已开启。应用播放时，其预设会叠加在当前设备的预设之上。</string>
+    <string name="ui_stack_app_presets_off" formatted="false">已关闭。应用播放时，其预设会替换当前设备的预设。开启后改为叠加生效。</string>
+    <string name="ui_stack_method" formatted="false">两个预设重叠时的处理方式</string>
+    <string name="ui_stack_add" formatted="false">直接相加</string>
+    <string name="ui_stack_softened" formatted="false">柔和叠加</string>
+    <string name="ui_stack_larger" formatted="false">取较大值</string>
+    <string name="ui_stack_add_detail" formatted="false">两者完整相加。各加 4 dB 低频最终得到 8 dB。</string>
+    <string name="ui_stack_softened_detail" formatted="false">较小的一项按一半计入。各加 4 dB 低频最终得到 6 dB。</string>
+    <string name="ui_stack_larger_detail" formatted="false">仅取幅度较大的一项。各加 4 dB 低频最终仍为 4 dB。</string>
+    <string name="ui_preset_plus_layer" formatted="false">%1$s + %2$s</string>
+    <string name="help_stack_apps_title" formatted="false">叠加应用预设</string>
+    <string name="help_stack_apps_body" formatted="false">开启后，应用专属预设会叠加在耳机或音箱的预设之上。这样你既能为单个应用单独调音，又不会丢失耳机本身的校准效果。
+
+关闭时，应用播放期间其预设会直接替换当前设备的预设。
+
+叠加时仅合并应用预设的均衡器与电平设置，不包含压缩器、声场宽度、混响与清晰度。</string>
+    <string name="help_stack_method_title" formatted="false">两个预设重叠时的处理方式</string>
+    <string name="help_stack_method_body" formatted="false">此选项仅在两个预设同时提升或同时衰减同一频段时生效；若一升一降，两者会直接相互抵消。
+
+「直接相加」将两者完整叠加，相当于串联两个均衡器。
+「柔和叠加」将幅度较小的一项折半计入。
+「取较大值」仅保留幅度更大的一项，避免两处低频增益叠加过头。</string>
+    <string name="ui_fine_volume" formatted="false">音量</string>
+    <string name="ui_safe_volume" formatted="false">安全音量</string>
+    <string name="help_safe_ranges_body" formatted="false">每根柱条代表对应频段在耳边贡献的声压级，以 dBA 计。空心柱表示当前音量下未启用 Eigentone 时的音乐声压，实心柱表示启用后的声压，方便直观查看均衡器带来的变化。\n\n人耳在 2 至 4 kHz 左右最容易受损。耳道会在该频段产生共振，使声音到达鼓膜时放大 10 至 15 dB，负责感知该频段的内耳细胞也最先损耗。噪声性听力损伤通常最先在 4 kHz 附近出现听阈下凹。\n\n极低频的加权占比要低得多，同等声压下 50 Hz 的计权值比 1 kHz 低约 30 dB，因此提升低频几乎不会改变估算数值。但大音量低频并非完全无害，它仍会让邻近频段的听觉疲劳，且现行标准可能低估其影响，切勿为了追求低频震感而开大音量。</string>
+    <string name="help_safe_ranges_title" formatted="false">声压来源分布</string>
+    <string name="ui_safe_most_harmful" formatted="false">最易伤耳</string>
+    <string name="ui_safe_without" formatted="false">未启用</string>
+    <string name="ui_safe_with" formatted="false">启用 Eigentone</string>
+    <string name="ui_safe_where_description" formatted="false">31 Hz 至 16 kHz 各频段在启用与未启用 Eigentone 时对耳边声压的贡献</string>
+    <string name="ui_safe_where_caption" formatted="false">阴影区域（约 2 至 4 kHz）的增益最容易推高耳边声压。耳道共振会放大该频段，且对应内耳区域最先受损。极低频的计权占比低得多，因此提升低频几乎不会让数值明显上升。</string>
+    <string name="ui_safe_where" formatted="false">声压来源分布</string>
+    <string name="ui_safe_total" formatted="false">耳边总声压</string>
+    <string name="ui_safe_eigentone" formatted="false">Eigentone 音效</string>
+    <string name="ui_safe_volume_fine">第 %1$s / %2$d 级，通过 Shell 权限读取，包含手机在 Android 标准档位之间保留的更精细档位。</string>
+    <string name="ui_safe_volume_coarse">第 %1$d / %2$d 级。Android 仅向应用报告整数档位。运行 Shell 权限后，Eigentone 可读取部分手机在档位之间保留的精细步进。</string>
+    <string name="ui_safe_volume_absolute" formatted="false">你的蓝牙耳机独立控制自身音量，Android 无法得知每降一档衰减了多少。此处按常见曲线估算，准确度低于有线耳机。</string>
+    <string name="ui_safe_phone_volume" formatted="false">手机音量</string>
+    <string name="ui_safe_dba" formatted="false">%1$d dBA</string>
+    <string name="ui_safe_full" formatted="false">耳机</string>
+    <string name="ui_safe_full_title" formatted="false">耳机满音量输出</string>
+    <string name="ui_safe_listening_level" formatted="false">聆听声压级</string>
+    <string name="ui_safe_level" formatted="false">约 %1$d dBA</string>
+    <string name="ui_safe_zone_safe" formatted="false">此音量安全，可放心长时间聆听。</string>
+    <string name="ui_safe_zone_careful" formatted="false">此音量下，每周安全聆听时长约为 %1$s。</string>
+    <string name="ui_safe_zone_loud" formatted="false">音量偏大，不宜久听。此音量下每周仅建议聆听约 %1$s，如需长时间聆听请调低音量。</string>
+    <string name="ui_safe_hours" formatted="false">%1$d 小时</string>
+    <string name="ui_safe_minutes" formatted="false">%1$d 分钟</string>
+    <string name="ui_safe_estimate" formatted="false">此数值为估算值（误差约 ±5 dBA），因为 Android 不会向应用提供入耳实际声压，且不同录音与手机存在差异。如果你了解耳机实际偏响或偏轻，可在上方调整。</string>
+    <string name="help_safe_volume_title" formatted="false">安全音量</string>
+    <string name="help_safe_volume_body" formatted="false">过大的声音会损伤内耳中微小的毛细胞，且这种损伤不可逆。真正关键的是音量大小与聆听时长的累积——通常按每周总暴露量计算。\n\n世界卫生组织（WHO）的安全聆听标准建议：80 dBA 下每周不超过 40 小时。音量每提高 3 dBA，安全时长减半：83 dBA 约为 20 小时，85 dBA 约为 13 小时，而 95 dBA 仅略超 1 小时。\n\ndBA 是按人耳受损规律加权计算的响度单位：中高频按全权重计入，极低频权重低得多。所有听力安全标准均采用此单位。\n\n由于 Android 无法告知应用入耳实际声压，该数值是根据手机音量、耳机满音量响度以及 Eigentone 的增益/衰减综合推算得出的。</string>
+    <string name="ui_use_current_volume_short" formatted="false">使用当前音量</string>
+    <string name="ui_fine_volume_off" formatted="false">Eigentone 关闭时按手机默认步进调节音量；开启后可按 1% 精细调节。</string>
+    <string name="ui_play_on_the_speaker_you_want_this" formatted="false">请在安静环境中，用需要校准的扬声器播放，并坐在平时的聆听位置。不要标记扬声器本身发不出来的极低音，强行提升只会加重失真和负担。</string>
+    <string name="ui_sweep_speaker_note" formatted="false">使用扬声器时，请坐在平时的聆听位置，不要把扬声器发不出来的极低音标记为“偏轻”，强行提升只会让扬声器超负荷。</string>
+    <string name="ui_turn_on_noise_cancelling_if_you" formatted="false">如果耳机支持降噪，请先开启降噪，并将耳机自带 App 中的 EQ 设为平直。</string>
+    <string name="ui_set_your_usual_music_volume_and" formatted="false">请将音量调至平时听歌的常用大小，测试过程中不要再调整。</string>
+    <string name="ui_stop_if_a_tone_is_ever" formatted="false">如果任何测试音让你感到不适，请立即停止。</string>
+    <string name="ui_listen_with_your_ear" formatted="false">请用%1$s聆听</string>
+    <string name="ui_next_tone_coming" formatted="false">下一段测试音即将播放…</string>
+    <string name="ui_listen_now_three_short_beeps" formatted="false">请仔细听三声短促的提示音…</string>
+    <string name="ui_did_you_hear_it" formatted="false">听到了吗？</string>
+    <string name="ui_this_phone_wouldn_t_play_the" formatted="false">此手机未能播放该测试音，请点击“重播”重试。</string>
+    <string name="ui_this_lifts_the_frequencies_you_heard" formatted="false">此曲线会将你听得最弱的频段按差值的一半进行提升。结果包含当前耳机自身的调音特性，因此最适合搭配这副耳机使用。</string>
+    <string name="ui_your_results_were_about_even_across" formatted="false">你在各频段的听感基本均衡，无需额外添加通用补偿曲线。</string>
+    <string name="ui_your_ears_differed_by_up_to" formatted="false">你的左右耳在部分频段相差最高达 %1$s dB（佩戴贴合度也可能造成差异）。Eigentone 可为左右耳分别应用独立 EQ，逐频段弥补一半差值。该设置将保存给 %2$s，你也可以稍后在“设备”页的“你的双耳”中进行设置。</string>
+    <string name="ui_each_ear_is_now_corrected" formatted="false">已启用双耳独立校准</string>
+    <string name="ui_correct_each_ear" formatted="false">启用双耳校准</string>
+    <string name="ui_correct_each_ear_anyway" formatted="false">仍要启用双耳校准</string>
+    <string name="ui_you_ll_hear_a_note_alternating" formatted="false">接下来你会听到一个测试音与相邻音高交替播放，只需判断它是否显得突出。大约有 %1$s 道简短问题，之后会对你标记的频点做进一步确认，全程约 3 分钟。</string>
+    <string name="ui_keep_your_volume_low_and_stop" formatted="false">请保持较低音量，若有任何测试音令你不适，请立即停止。</string>
+    <string name="ui_if_you_re_unsure_answer_same" formatted="false">如果不确定，请选择“相同”。只有明显的差异才值得修正。</string>
+    <string name="ui_step_of" formatted="false">第 %1$s 步，共 %2$s 步</string>
+    <string name="ui_does_this_note_stand_out_from" formatted="false">这个音是否比旁边的音更突出？</string>
+    <string name="ui_checking_again_does_this_note_stand" formatted="false">再次确认：这个音是否比旁边的音更突出？</string>
+    <string name="ui_playing_the_note_beside_it" formatted="false">正在播放：相邻参考音</string>
+    <string name="ui_playing_this_note" formatted="false">正在播放：当前测试音</string>
+    <string name="ui_stands_out" formatted="false">更突出</string>
+    <string name="ui_same" formatted="false">相同</string>
+    <string name="ui_weaker" formatted="false">更弱</string>
+    <string name="ui_playing_second_note" formatted="false">正在播放：第二个音</string>
+    <string name="ui_playing_first_note" formatted="false">正在播放：第一个音</string>
+    <string name="ui_first" formatted="false">第一个</string>
+    <string name="ui_second" formatted="false">第二个</string>
+    <string name="ui_about_the_same" formatted="false">差不多</string>
+    <string name="ui_with_filters" formatted="false">开启滤波器</string>
+    <string name="ui_hear_tuned" formatted="false">试听校准效果</string>
+    <string name="ui_eq_in_a_headphone_app_such" formatted="false">耳机配套 App（如 soundcore、Sony 或 Galaxy Wearable）中的 EQ 会与本应用叠加生效。为获得最清晰的效果，请将其设为平直或默认，并关闭所有低音增强功能。</string>
+    <string name="ui_correct" formatted="false">要校准 %1$s 吗？</string>
+    <string name="ui_a_correction_evens_out_these_headphones" formatted="false">耳机校准会依据公开频响测量数据抚平这副耳机的声音偏差。你可以随时撤销或调低校准强度。</string>
+    <string name="ui_find_a_correction" formatted="false">查找耳机校准</string>
+    <string name="ui_looking" formatted="false">正在查找…</string>
+    <string name="ui_last_playing" formatted="false">上次播放：%1$s</string>
+    <string name="ui_play_something_to_set_up_its" formatted="false">先播放一段音频，即可为该应用设置分应用预设。</string>
+    <string name="ui_use_for_this_app" formatted="false">为此应用使用“%1$s”</string>
+    <string name="ui_preset_was_deleted" formatted="false">预设已删除</string>
+    <string name="ui_another_audio_app_has_control_try" formatted="false">其他音频应用正在占用控制权，请尝试关闭或停用 %1$s。</string>
+    <string name="ui_copy_status_details" formatted="false">复制状态详情</string>
+    <string name="ui_copied" formatted="false">已复制</string>
+    <string name="ui_no_filters_yet_add_one_to" formatted="false">还没有滤波器，添加一个即可开始塑形声音。</string>
+    <string name="ui_tap_a_point_on_the_curve" formatted="false">点击曲线上的控制点即可编辑。</string>
+    <string name="ui_this_phone_refused_the_analyser" formatted="false">此手机拒绝了频谱分析仪的访问请求。</string>
+    <string name="ui_filter_of" formatted="false">第 %1$s 个滤波器，共 %2$s 个</string>
+    <string name="ui_bell" formatted="false">钟形</string>
+    <string name="ui_low_shelf" formatted="false">低架</string>
+    <string name="ui_high_shelf" formatted="false">高架</string>
+    <string name="ui_high_pass" formatted="false">高通</string>
+    <string name="ui_low_pass" formatted="false">低通</string>
+    <string name="ui_tilt" formatted="false">倾斜</string>
+    <string name="ui_notch" formatted="false">陷波</string>
+    <string name="ui_band_pass" formatted="false">带通</string>
+    <string name="ui_slope" formatted="false">斜率</string>
+    <string name="ui_channel" formatted="false">声道</string>
+    <string name="ui_output_level" formatted="false">输出电平</string>
+    <string name="ui_measure_action" formatted="false">使用麦克风测量</string>
+    <string name="ui_measure_action_detail" formatted="false">播放测试音并拾音，抚平你聆听位置的声音偏差</string>
+    <string name="ui_measure_title" formatted="false">测量 %1$s</string>
+    <string name="ui_measure_car" formatted="false">在车内测量时，请先停车熄火，并关闭车机自带的 EQ、等响度以及随速音量补偿，以免它们被当作车辆本身声学特性测进去。</string>
+    <string name="ui_measure_intro" formatted="false">Eigentone 会通过扬声器播放约 15 秒的测试音，同时用麦克风拾音，在你平时聆听位置附近略微错开的 3 个点位各测一次，随后计算出温和的校准曲线。\n\n请将音量调至平时聆听大小，保持房间安静，将手机拿在头部平时所在的位置，麦克风朝向扬声器。播放测试音期间 EQ 会暂时直通。</string>
+    <string name="ui_measure_phone_mic" formatted="false">当前使用手机内置麦克风，它对各频段的灵敏度并不均匀，尤其是极低频和极高频。校准曲线会避开两端并控制提升幅度，以保证安全可靠。使用 USB 测量麦克风可获得更精准的结果。</string>
+    <string name="ui_measure_usb_mic" formatted="false">检测到已接入 USB 麦克风，将使用它进行测量。</string>
+    <string name="ui_measure_playing" formatted="false">正在测量第 %1$d/%2$d 个点位，请保持静止与安静。</string>
+    <string name="ui_measure_move" formatted="false">第 %1$d/%2$d 个点位已完成。请在聆听位置附近将手机移动约 30 厘米，然后测量下一个点位。</string>
+    <string name="ui_measure_next_spot" formatted="false">测量下一个点位</string>
+    <string name="ui_measure_result" formatted="false">浅色曲线是麦克风在三个点位测得的平均频响，亮色曲线是生成的校准曲线。它瞄准的是聆听位置上更讨耳的目标平衡，而非死板的平直线——车内会保留较多低频，房间略多一点，两者高频都会稍作柔和。它会最多衰减 12 dB 峰谷中的尖峰，提升谷值不超过 4 dB，并避开扬声器发不出或麦克风拾不到的频段。结果已保存为该扬声器的预设，连接时自动加载，你也可以像其他校准一样调低强度。</string>
+    <string name="ui_measure_graph_description" formatted="false">20 Hz 至 20 kHz 的实测频响与校准曲线</string>
+    <string name="ui_measure_legend_measured" formatted="false">实测</string>
+    <string name="ui_measure_legend_correction" formatted="false">校准</string>
+    <string name="ui_measure_use" formatted="false">应用校准</string>
+    <string name="ui_try_again" formatted="false">重试</string>
+    <string name="ui_measure_preset_name" formatted="false">房间校准：%1$s</string>
+    <string name="ui_measure_failed" formatted="false">手机无法同时播放和录音，请关闭正在使用麦克风的应用后重试。</string>
+    <string name="ui_measure_not_heard" formatted="false">麦克风未拾取到测试音。请确认扬声器正在发声并调大音量后重试。</string>
+    <string name="ui_measure_too_quiet" formatted="false">相比环境底噪，测试音太轻了。请调大音量或让房间更安静后重试。</string>
+    <string name="ui_measure_needs_mic" formatted="false">测量需要使用麦克风权限。过程不会录制或保存任何音频，仅读取各测试音的电平。</string>
+    <string name="help_measure_title" formatted="false">使用麦克风测量</string>
+    <string name="help_measure_body" formatted="false">适用于扬声器或车载音响——在这些场景下，声学空间对声音的影响与扬声器本身同样巨大。Eigentone 会从极低频到极高频依次播放稳定测试音，由麦克风读取到达聆听位置的响度。通过平均 3 个点位的数据，可避免单个精确位置上局部声波抵消造成的误判。\n\n校准会重点削减房间驻波带来的尖峰，而对凹谷只做轻微提升（硬填凹谷会消耗大量动态余量却几乎听不出改善）。手机内置麦克风频响并不平直，因此请将结果视为良好的调音起点，而非实验室级测量；如接入 USB 测量麦克风，应用会自动优先使用。\n\n全程不会录制或保存任何音频，仅读取每个测试音的电平。</string>
+    <string name="ui_dynamic" formatted="false">动态</string>
+    <string name="ui_dynamic_detail" formatted="false">当该频段响度过高时额外压低</string>
+    <string name="ui_dynamic_no_room" formatted="false">正在等待空闲频段。压缩器、清晰度与低频质感已占用所需频段。</string>
+    <string name="help_dynamic_filter_title" formatted="false">动态滤波器</string>
+    <string name="help_dynamic_filter_body" formatted="false">动态滤波器在完成常规 EQ 塑形的同时，还会在该频段响度超过阈值时将其自动压低——相当于只作用于这一频段的压缩器。非常适合处理只在响亮时才刺耳或烦人的频段，例如尖锐的镲片或发闷轰头的低音。\n\n“阈值”决定何时开始介入（基于进入前级增益前的音乐电平），“压缩比”决定压制力度。例如 3 : 1 表示输入每高出 3 dB，输出仅增加 1 dB。钟形滤波器监测其中心频率周围至少三分之二倍频程的范围；低架监测其下方所有频段，高架则监测其上方所有频段。\n\n它需要占用 Android 多段压缩器 6 个频段中的 1 个（与压缩器、清晰度和低频质感共享）。列表中靠前的滤波器优先分配，需要排队的会给出提示。部分手机可用频段较少，动态滤波器可能无法运行。由于作用于双声道，单声道滤波器无法设为动态。</string>
+    <string name="ui_output_peak" formatted="false">峰值 %1$s</string>
+    <string name="ui_output_meter_description" formatted="false">输出电平：平均 %1$s，峰值 %2$s</string>
+    <string name="help_meter_title" formatted="false">输出电平</string>
+    <string name="help_meter_body" formatted="false">曲线旁的细长电平表显示当前播放音频的总响度，由 Android 随频谱一同读取。填充条表示平均电平，横线表示峰值（会短暂停留以便观察瞬态峰值），顶部为满刻度。\n\n当峰值触及满刻度时电平表会变红，此时可能发生失真或削波。若出现此情况，请调低前级增益，或在设置中开启自动动态余量或限幅器。\n\n不同手机中 Android 读取电平的位置可能在系统音量之前或之后，因此请将其作为判断动态余量的参考，而非实际入耳响度。</string>
+    <string name="ui_channel_both" formatted="false">双声道</string>
+    <string name="ui_channel_left" formatted="false">左声道</string>
+    <string name="ui_channel_right" formatted="false">右声道</string>
+    <string name="ui_channel_left_short" formatted="false">L</string>
+    <string name="ui_channel_right_short" formatted="false">R</string>
+    <string name="help_channel_title" formatted="false">声道</string>
+    <string name="help_channel_body" formatted="false">设置该滤波器作用于哪一侧声道。通常选择“双声道”；选择“左声道”或“右声道”可单独调整一侧，用于修正耳机左右偏音，或补偿单耳对某频段的听感差异。此时曲线图会分别显示左右声道曲线，控制点也会标注 L 或 R。\n\n单声道滤波器不会写入导出的 EQ 文件（导出格式仅支持双声道共用一条曲线）。如需通过测试为左右耳生成独立 EQ，请使用“设备”页中的听力测试。</string>
+    <string name="ui_db_per_octave" formatted="false">dB/倍频程</string>
+    <string name="ui_slope_option" formatted="false">%1$d dB/倍频程</string>
+    <string name="help_slope_title" formatted="false">斜率</string>
+    <string name="help_slope_body" formatted="false">决定高通或低通滤波器在截止频率之外滚降的陡峭程度，单位为 dB/倍频程。6 为平缓滚降（无需设置 Q 值）；12 最为常用；24 至 48 切得非常干脆，适合去除低频隆隆声或高频嘶声而不影响其他频段。\n\nQ 值控制拐角处的形状：0.71 最平滑，更高的值会在截止前产生一个小峰值。\n\n导出的参数文件支持 12、24、36 和 48 dB/倍频程；若预设包含 6 或 18 斜率，请使用“导出 EQ 文件”将其保存为曲线。</string>
+    <string name="ui_android_s_own_spatial_audio_is" formatted="false">Android 自带空间音频已开启，会与本效果叠加，建议一次只开启一个。</string>
+    <string name="ui_centre" formatted="false">居中</string>
+    <string name="ui_a_separate_eq_for_each_ear" formatted="false">为 %1$s 单独配置左右耳独立 EQ</string>
+    <string name="ui_for_from_your_hearing_check_on" formatted="false">适用于 %1$s，来自 %2$s 的听力测试。</string>
+    <string name="ui_for_from_your_check_on" formatted="false">适用于 %1$s，来自 %2$s 的测试。%3$s</string>
+    <string name="ui_ear_correction_is_also_saved_for" formatted="false">双耳校准也已保存给 %1$s，连接时将自动开启。</string>
+    <string name="ui_nothing_added_at_this_volume" formatted="false">当前音量下无额外补偿。</string>
+    <string name="ui_now_adding_bass_and_treble" formatted="false">当前补偿：低频 %1$s，高频 %2$s。</string>
+    <string name="ui_this_preset_s_compressor_is_on" formatted="false">此预设自带压缩器已开启，当前优先使用它。</string>
+    <string name="ui_loud_music_could_reach_which_can" formatted="false">大动态乐段最高可达 %1$s，可能引发削波失真。请开启限幅器，或降低前级增益与压缩器补偿增益。</string>
+    <string name="ui_loud_music_could_reach_the_limiter" formatted="false">大动态乐段最高可达 %1$s，当前由限幅器压制，可能会削平瞬态峰值。降低前级增益或压缩器补偿增益可避免此情况。</string>
+    <string name="ui_level_going_into_the_eq" formatted="false">进入 EQ 的电平：%1$s</string>
+    <string name="ui_none" formatted="false">无</string>
+    <string name="ui_assign" formatted="false">分配给 %1$s</string>
+    <string name="ui_current_preset_assigned" formatted="false">当前使用的正是已分配的预设</string>
+    <string name="ui_your_presets" formatted="false">我的预设</string>
+    <string name="ui_general" formatted="false">通用</string>
+    <string name="ui_add_to_favourites" formatted="false">收藏 %1$s</string>
+    <string name="ui_remove_from_favourites" formatted="false">取消收藏 %1$s</string>
+    <string name="ui_edit" formatted="false">编辑 %1$s</string>
+    <string name="ui_delete" formatted="false">删除 %1$s</string>
+    <string name="ui_update" formatted="false">更新 %1$s</string>
+    <string name="ui_this_preset_uses_faders_or_a" formatted="false">此预设包含推子、自由曲线、6/18 dB 斜率或单声道滤波器。“导出 EQ 文件”将改为导出为单条曲线，且不包含单声道滤波器。</string>
+    <string name="ui_save_preset" formatted="false">保存预设</string>
+    <string name="ui_yes" formatted="false">是</string>
+    <string name="ui_not_checked_yet" formatted="false">尚未检测</string>
+    <string name="ui_this_phone_only_allowed_bands_so" formatted="false">此手机仅允许使用 %1$s 个频段，因此较窄的滤波器精度会有所下降。</string>
+    <string name="ui_with_earbuds_fit_matters_more_than" formatted="false">对于入耳式耳机，佩戴密闭性比任何调音设置都更重要。如果低频显得单薄，调 EQ 前先换一对更贴合的耳塞套试试。</string>
+    <string name="ui_get_a_good_seal" formatted="false">确保良好密闭性</string>
+    <string name="ui_eq_in_a_headphone_app_such_2" formatted="false">耳机配套 App（如 soundcore）中的 EQ 会与本应用叠加。请将其设为平直或默认，否则改动会重复生效。</string>
+    <string name="ui_use_one_eq_at_a_time" formatted="false">一次只用一个 EQ</string>
+    <string name="ui_it_picks_a_correction_for_your" formatted="false">它会先为你的耳机匹配已知的校准曲线，再根据你的偏好微调，并始终与你原有的声音做对比。</string>
+    <string name="ui_start_with_find_my_sound" formatted="false">从“寻找我的声音”开始</string>
+    <string name="ui_a_change_of_2_or_3" formatted="false">2 到 3 dB 的调整就已经非常明显。过大幅度的提升往往会引入失真并拉低整体音量。</string>
+    <string name="ui_change_a_little_at_a_time" formatted="false">每次微调一点</string>
+    <string name="ui_if_something_is_too_loud_cutting" formatted="false">如果某个频段太突出，衰减它通常比把其他所有频段都拉高听起来更干净。</string>
+    <string name="ui_prefer_cuts_to_boosts" formatted="false">多做衰减，少做提升</string>
+    <string name="ui_your_ears_adapt_within_minutes_so" formatted="false">耳朵几分钟内就会适应新声音，因此要勤用直通来回对比。如果听不出明显改善，不如保留更简洁的设置。</string>
+    <string name="ui_compare_with_bypass" formatted="false">多用直通对比</string>
+    <string name="ui_one_track_can_mislead_you_test" formatted="false">单首曲目容易误导判断，定型前请用几首你熟悉的歌多听听。</string>
+    <string name="ui_try_several_songs" formatted="false">多换几首歌试听</string>
+    <string name="ui_search_results" formatted="false">搜索结果</string>
+    <string name="ui_all_shapes" formatted="false">全部曲线模板</string>
+    <string name="ui_eigentone_is_off_so_you_won" formatted="false">Eigentone 已关闭，开启后才能听到此效果。</string>
+    <string name="ui_bypass_is_on_so_you_won" formatted="false">直通已开启，关闭后才能听到此效果。</string>
+    <string name="ui_edit_shape" formatted="false">编辑曲线模板</string>
+    <string name="ui_the_whole_library" formatted="false">完整曲线库</string>
+    <string name="ui_shapes_you_ve_starred" formatted="false">已收藏的曲线模板</string>
+    <string name="ui_no_shapes_match_that" formatted="false">没有匹配的曲线模板。</string>
+    <string name="ui_tap_the_star_on_any_shape" formatted="false">点击任意曲线模板上的星标即可收藏到这里。</string>
+    <string name="ui_hear" formatted="false">试听 %1$s</string>
+    <string name="ui_start_tone" formatted="false">开始播放测试音</string>
+    <string name="ui_stop_tone" formatted="false">停止测试音</string>
+    <string name="ui_climb" formatted="false">自动扫频</string>
+    <string name="ui_pause_climb" formatted="false">暂停扫频</string>
+    <string name="ui_compare_with_nearby_notes" formatted="false">与相邻频点对比</string>
+    <string name="ui_stop_comparing" formatted="false">停止对比</string>
+    <string name="ui_add_to_my_sound_2" formatted="false">将 %1$s 加入我的声音</string>
+    <string name="ui_discard_marks" formatted="false">清除标记</string>
+    <string name="ui_choose_a" formatted="false">选择 A</string>
+    <string name="ui_choose_b" formatted="false">选择 B</string>
+    <string name="ui_i_prefer_a" formatted="false">我更喜欢 A</string>
+    <string name="ui_i_prefer_b" formatted="false">我更喜欢 B</string>
+    <string name="ui_effect_on" formatted="false">%1$s 已开启</string>
+    <string name="ui_effect_off" formatted="false">%1$s 已关闭</string>
+    <string name="ui_band_bass" formatted="false">低频</string>
+    <string name="ui_band_mids" formatted="false">中频</string>
+    <string name="ui_band_treble" formatted="false">高频</string>
+    <string name="ui_unchanged" formatted="false">未更改</string>
+    <string name="ui_faders_miss_shape" formatted="false">%1$s 段推子与该曲线模板的最大偏差为 %2$s dB。</string>
+    <string name="ui_compression_curve_description" formatted="false">压缩曲线：超过 %1$s dB 的电平将按 %2$s : 1 进行压缩。</string>
+    <string name="ui_sweep_now" formatted="false">当前：%1$s。你的目标频点会每隔一个音播放一次。如果比相邻音更突出，标记为“偏响”；如果明显凹陷，标记为“偏轻”。</string>
+    <string name="ui_sweep_now_your_spot" formatted="false">当前：%1$s（你的目标频点）。目标频点会每隔一个音播放一次。如果比相邻音更突出，标记为“偏响”；如果明显凹陷，标记为“偏轻”。</string>
+    <string name="ui_backup_saved" formatted="false">备份已保存。</string>
+    <string name="ui_could_not_save_backup" formatted="false">无法保存备份：%1$s</string>
+    <string name="ui_eq_file_saved" formatted="false">EQ 文件已保存。</string>
+    <string name="ui_could_not_save_file" formatted="false">无法保存文件：%1$s</string>
+    <string name="ui_saved" formatted="false">%1$s（已保存）</string>
+    <string name="ui_choose_below" formatted="false">请在下方选择</string>
+    <string name="ui_my_current_sound" formatted="false">当前声音</string>
+    <string name="ui_equaliser_curve_use_the_filter_controls" formatted="false">均衡器曲线。使用下方的滤波器控件进行调节。</string>
+    <string name="ui_equaliser_curves_with_a_separate_curve" formatted="false">均衡器曲线，左右耳各有一条独立曲线。</string>
+    <string name="ui_saved_2" formatted="false">已保存</string>
+    <string name="ui_right_ear" formatted="false">右耳</string>
+    <string name="ui_left_ear" formatted="false">左耳</string>
+    <string name="ui_my_sound" formatted="false">我的声音</string>
+    <string name="ui_current_shape" formatted="false">当前曲线模板：%1$s</string>
+    <string name="ui_band_faders_use_the_band_controls" formatted="false">%1$s 段推子。使用下方的频段控件逐一调节。</string>
+    <string name="ui_current_sound_curve" formatted="false">当前声音曲线</string>
+    <string name="ui_android_blocked_the_background_service" formatted="false">Android 阻止了后台服务：%1$s</string>
+    <string name="ui_added" formatted="false">已添加 %1$s。</string>
+    <string name="ui_couldn_t_get_the_headphone_list" formatted="false">无法获取耳机列表，请检查网络连接后重试。</string>
+    <string name="ui_share" formatted="false">分享 %1$s</string>
+    <string name="ui_other_audio_effect_apps" formatted="false">其他音效应用：%1$s</string>
+    <string name="ui_edited" formatted="false">%1$s（已修改）</string>
+    <string name="ui_problem_see_the_system_tab" formatted="false">出现问题，请查看设置</string>
+    <string name="ui_starting" formatted="false">正在启动…</string>
+    <string name="ui_another_audio_app_has_taken_control" formatted="false">其他音频应用已接管控制权</string>
+    <string name="ui_deleted" formatted="false">已删除 %1$s。</string>
+    <string name="ui_could_not_read_that_file" formatted="false">无法读取该文件：%1$s</string>
+    <string name="ui_imported_eq" formatted="false">导入的 EQ</string>
+    <string name="ui_imported_filters" formatted="false">已导入滤波器：%1$s。</string>
+    <string name="ui_imported_a_curve_with_points" formatted="false">已导入包含 %1$s 个控制点的曲线。</string>
+    <string name="ui_no_eq_found_choose_an_autoeq" formatted="false">未找到有效的 EQ 数据。请选择 AutoEq 或 Equalizer APO 的 ParametricEQ / GraphicEQ 文件。</string>
+    <string name="ui_could_not_read_that_file_2" formatted="false">无法读取该文件。</string>
+    <string name="ui_backup_restored" formatted="false">备份已恢复。</string>
+    <string name="ui_that_isn_t_an_eigentone_backup" formatted="false">这不是有效的 Eigentone 备份文件。</string>
+    <string name="ui_updated" formatted="false">已更新 %1$s。</string>
+    <string name="ui_could_not_load_the_headphone_list" formatted="false">无法加载耳机列表：%1$s</string>
+    <string name="ui_could_not_download_that_profile_it" formatted="false">无法下载该配置文件，它可能没有参数均衡器版本。</string>
+    <plurals name="ui_shell_allow_all_detail">
+        <item quantity="one">一键授予通知、识别当前播放应用及后台运行权限。还有 %d 项未授权。</item>
+        <item quantity="other">一键授予通知、识别当前播放应用及后台运行权限。还有 %d 项未授权。</item>
+    </plurals>
+    <plurals name="ui_shape_count">
+        <item quantity="one" formatted="false">%1$d 个曲线模板</item>
+        <item quantity="other" formatted="false">%1$d 个曲线模板</item>
+    </plurals>
+    <plurals name="ui_room_for_filters">
+        <item quantity="one" formatted="false">此预设最多只能再添加 %1$d 个滤波器，其余部分将被忽略。</item>
+        <item quantity="other" formatted="false">此预设最多只能再添加 %1$d 个滤波器，其余部分将被忽略。</item>
+    </plurals>
+    <plurals name="ui_hearing_status">
+        <item quantity="one" formatted="false">%1$s，测试音 %2$d。第 %3$d/%4$d 部分，已作答 %5$d 次。</item>
+        <item quantity="other" formatted="false">%1$s，测试音 %2$d。第 %3$d/%4$d 部分，已作答 %5$d 次。</item>
+    </plurals>
+    <string name="ui_no" formatted="false">否</string>
+    <string name="ui_which_note_is_stronger" formatted="false">这两个音中，哪一个更响？</string>
+    <string name="ui_which_note_is_weaker" formatted="false">这两个音中，哪一个更轻？</string>
+    <string name="engine_channel" formatted="false">均衡器运行中</string>
+    <string name="shell_pair_channel" formatted="false">配对</string>
+    <string name="shell_pair_looking_title" formatted="false">通过无线调试配对 Eigentone</string>
+    <string name="shell_pair_looking_body" formatted="false">请在“无线调试”中点击“使用配对码配对设备”。点击此处立即打开。</string>
+    <string name="shell_pair_dev_off_title" formatted="false">请先开启开发者选项</string>
+    <string name="shell_pair_dev_off_body" formatted="false">开发者选项尚未开启。请进入“关于手机”，如有“软件信息”请先点入，然后连续点击“版本号”7 次（系统可能会要求输入锁屏密码）。</string>
+    <string name="shell_pair_dev_on_title" formatted="false">开发者选项已开启</string>
+    <string name="shell_pair_dev_on_body" formatted="false">点击此处打开“无线调试”，然后点击“使用配对码配对设备”。</string>
+    <string name="shell_pair_found_title" formatted="false">准备输入配对码</string>
+    <string name="shell_pair_found_body" formatted="false">点击“输入配对码”，填写系统设置中显示的数字。</string>
+    <string name="shell_pair_working_title" formatted="false">正在配对…</string>
+    <string name="shell_pair_failed_title" formatted="false">配对失败</string>
+    <string name="shell_pair_wrong_code" formatted="false">配对码不匹配，请重新输入系统设置中当前显示的配对码。</string>
+    <string name="shell_pair_failed_body" formatted="false">请保持“无线调试”开启且配对码弹窗处于显示状态，然后重试。</string>
+    <string name="shell_pair_done_title" formatted="false">Eigentone 已配对</string>
+    <string name="shell_pair_done_body" formatted="false">Shell 权限已配置完成，单声道、演播室等高级功能现已可用。你可以关闭“无线调试”，它们仍会持续生效；重启或更新后，Eigentone 会自动短暂开启约半分钟以重新连接。</string>
+    <string name="shell_pair_done_not_started" formatted="false">已配对，但 Shell 权限未能启动。请保持“无线调试”开启，并在 Eigentone 中点击“启动 Shell 权限”。</string>
+    <string name="shell_pair_code_label" formatted="false">配对码</string>
+    <string name="shell_pair_enter_code" formatted="false">输入配对码</string>
+    <string name="shell_pair_cancel" formatted="false">取消</string>
+    <string name="mono_channel" formatted="false">单声道音频</string>
+    <string name="balance_left_on_title" formatted="false">左右平衡仍处于偏移状态</string>
+    <string name="balance_left_on_body" formatted="false">Shell 权限已停止，Eigentone 无法自动将系统左右平衡归中。点击前往 Android“无障碍”设置手动居中。</string>
+    <string name="mono_left_on_title" formatted="false">单声道音频仍处于开启状态</string>
+    <string name="mono_left_on_body" formatted="false">Shell 权限已停止，Eigentone 无法自动将其关闭。点击前往 Android“无障碍”设置手动关闭。</string>
+    <string name="engine_on" formatted="false">均衡器已开启</string>
+    <string name="engine_apps_using" formatted="false">正在使用 Eigentone 的应用：</string>
+    <string name="engine_no_apps" formatted="false">当前无音频播放</string>
+    <string name="engine_every_app" formatted="false">所有应用</string>
+    <string name="engine_preset_line" formatted="false">%1$s · %2$s</string>
+    <string name="engine_resume" formatted="false">恢复</string>
+    <string name="engine_next_preset" formatted="false">下一个预设</string>
+    <string name="engine_turn_off" formatted="false">关闭</string>
+    <string name="ui_bass_frequency" formatted="false">低频频率</string>
+    <string name="ui_extra_bass" formatted="false">%1$s 处额外低频</string>
+    <string name="help_bass_frequency_title" formatted="false">低频频率</string>
+    <string name="help_bass_frequency_body" formatted="false">决定低频调节的截止范围。较低的频率只影响极低频下潜，较高的频率则会延伸至鼓点冲击力与温暖感。</string>
+    <string name="help_extra_bass_title" formatted="false">额外低频</string>
+    <string name="help_extra_bass_body" formatted="false">从旧版本保留的第二项低频设置，用于在两项低频控制合并为一项时保持原有听感不变。将其归零即可移除。</string>
+    <string name="ui_shape_source" formatted="false">来源：%1$s</string>
+    <string name="ui_target" formatted="false">目标曲线</string>
+    <string name="ui_target_published" formatted="false">原始发布</string>
+    <string name="ui_target_harman" formatted="false">哈曼</string>
+    <string name="ui_target_less_bass" formatted="false">低频偏少</string>
+    <string name="ui_target_more_bass" formatted="false">低频偏多</string>
+    <string name="ui_target_no_bass_lift" formatted="false">无低频增益</string>
+    <string name="ui_target_diffuse" formatted="false">参考</string>
+    <string name="ui_target_published_detail" formatted="false">按 AutoEq 原始发布的校准曲线应用。</string>
+    <string name="ui_target_published_below_harman" formatted="false">按 AutoEq 原始发布曲线应用，其极低频比哈曼曲线低约 %1$d dB。如果听起来偏单薄，可以试试哈曼。</string>
+    <string name="welcome_start" formatted="false">开始</string>
+    <string name="welcome_swipe_finish" formatted="false">滑动开始聆听</string>
+    <string name="welcome_next" formatted="false">下一步</string>
+    <string name="ui_autoeq_detected" formatted="false">已根据已连接的 %1$s 匹配结果，按测量质量优先排序。如非你的型号，请手动搜索。</string>
+    <string name="ui_target_harman_detail" formatted="false">哈曼盲听测试中最多听众偏爱的曲线，约占受试者的 64%。</string>
+    <string name="ui_target_less_bass_detail" formatted="false">比哈曼曲线少约 2 dB 低频，约 21% 的受试者偏爱此风格。</string>
+    <string name="ui_target_more_bass_detail" formatted="false">比哈曼曲线多 5 dB 低频，约 15% 的受试者偏爱增加 4 至 6 dB 低频。</string>
+    <string name="ui_target_no_bass_lift_detail" formatted="false">移除低频增益后的哈曼目标曲线，声音更清瘦克制。</string>
+    <string name="ui_target_diffuse_detail" formatted="false">较早期的扩散场参考曲线。哈曼测试中的听众普遍认为它低频偏薄，且 2 至 4 kHz 频段偏靠前。</string>
+    <string name="help_target_title" formatted="false">目标曲线</string>
+    <string name="help_target_body" formatted="false">实测耳机校准会将耳机拉向某种特定声音风格，但不同公开数据的低频目标并不一致。此处可将其切换为你偏好的目标风格。各项比例来自哈曼盲听测试的群体统计，实际仍以你的个人喜好为准。目标曲线会随预设一同保存。</string>
+    <string name="ui_target_prompt_title" formatted="false">听起来偏薄？试试哈曼目标曲线</string>
+    <string name="ui_target_prompt_body" formatted="false">此校准的低频量感低于哈曼测试中大多数听众的偏好，你可以用自己的音乐现场对比。</string>
+    <string name="ui_target_prompt_action" formatted="false">对比目标曲线</string>
+    <string name="ui_appearance" formatted="false">外观</string>
+    <string name="ui_theme" formatted="false">主题</string>
+    <string name="ui_theme_device" formatted="false">跟随系统</string>
+    <string name="ui_theme_light" formatted="false">浅色</string>
+    <string name="ui_theme_dark" formatted="false">深色</string>
+    <string name="help_theme_title" formatted="false">主题</string>
+    <string name="help_theme_body" formatted="false">“跟随系统”会同步手机的浅色/深色模式（含定时切换）。浅色适合明亮环境，深色适合暗光环境，均不影响音质。</string>
+    <string name="ui_reverb" formatted="false">混响</string>
+    <string name="ui_reverb_small_room" formatted="false">小房间</string>
+    <string name="ui_reverb_medium_room" formatted="false">中房间</string>
+    <string name="ui_reverb_large_room" formatted="false">大房间</string>
+    <string name="ui_reverb_medium_hall" formatted="false">中型音乐厅</string>
+    <string name="ui_reverb_large_hall" formatted="false">大型音乐厅</string>
+    <string name="ui_reverb_plate" formatted="false">板式混响</string>
+    <string name="ui_reverb_detail_off" formatted="false">仅对向均衡器广播音频会话的应用生效；运行 Shell 权限后可覆盖所有应用。</string>
+    <string name="ui_reverb_detail_shell" formatted="false">通过 Shell 权限作用于所有应用的媒体音频，开启期间会增加约 90 ms 延迟。</string>
+    <string name="ui_reverb_every_app" formatted="false">正通过 Shell 权限作用于所有应用的媒体音频，增加约 90 ms 延迟。通话、闹钟与通知保持干声不受影响。</string>
+    <string name="ui_reverb_every_app_failed">未能覆盖所有应用，目前仅对广播音频会话的应用生效：%1$s</string>
+    <string name="ui_reverb_every_app_short" formatted="false">所有应用</string>
+    <string name="ui_reverb_reaching" formatted="false">正作用于 %1$s。未广播音频会话的应用不会获得混响效果。</string>
+    <string name="ui_reverb_waiting" formatted="false">尚无应用广播音频会话。请开始播放，若已在播放请尝试重启音乐应用。部分应用从不广播会话，因此无法获得混响效果。</string>
+    <string name="ui_reverb_can_reach" formatted="false">可作用于 %1$s 以及其他广播音频会话的应用。</string>
+    <string name="help_reverb_title" formatted="false">混响</string>
+    <string name="help_reverb_body" formatted="false">为声音添加空间反射与残响。运行 Shell 权限时，它通过与真实声场宽度、交叉馈送相同的音频捕获通道作用于所有应用的媒体音频，会增加约 90 ms 延迟。未开启时，Android 仅允许对向均衡器广播音频会话的应用添加混响，此处会显示已生效的应用（EQ 仍对全局生效）。混响随预设保存，开启直通时会关闭。</string>
+    <string name="ui_reverb_amount" formatted="false">混响比例</string>
+    <string name="help_reverb_amount_title" formatted="false">混响比例</string>
+    <string name="help_reverb_amount_body" formatted="false">控制空间反射声相对于原音乐的响度，100% 时与原声等响。过高会显得遥远或浑浊，且需开启限幅器控制峰值，建议按需适度使用。</string>
+    <string name="ui_fader_touch" formatted="false">推子触控</string>
+    <string name="ui_fader_precision" formatted="false">精准</string>
+    <string name="ui_fader_smooth" formatted="false">流畅绘制</string>
+    <string name="help_fader_touch_title" formatted="false">推子触控</string>
+    <string name="help_fader_touch_body" formatted="false">“精准”模式会锁定你按住的推子（即使手指横向偏移），并从当前位置上下微调，轻点仅选中而不会让推子跳变。“流畅绘制”允许手指横扫推子一笔画出整条曲线，并以连续曲线显示。</string>
+    <string name="ui_fader_overview" formatted="false">完整推子曲线。点击或拖动可快速滚动到对应位置。</string>
+    <string name="ui_fader_view" formatted="false">推子视图</string>
+    <string name="ui_fader_view_scroll" formatted="false">滚动</string>
+    <string name="ui_fader_view_full" formatted="false">全览</string>
+    <string name="ui_expand_faders" formatted="false">全屏展开推子</string>
+    <string name="help_fader_view_title" formatted="false">推子视图</string>
+    <string name="help_fader_view_body" formatted="false">“滚动”在精准模式下为每个推子保留一指宽度，左右滑动可查看其余频段，上方显示整条曲线缩略图，点击或拖动缩略图即可快速定位。“全览”将所有推子同屏显示，并提供展开按钮以横屏全屏操作。</string>
+    <string name="help_fader_controls_title" formatted="false">推子触控与视图</string>
+    <string name="help_fader_controls_body" formatted="false">“精准”模式只在按住推子帽时才会移动，随后锁定该推子并从当前位置微调，轻点或沿滑轨滑动不会误触；两种模式下双击推子均可恢复至预设保存值。“流畅绘制”可横扫推子一笔画出曲线。“滚动”视图为每个推子留出一指宽度，上方显示整体曲线缩略图：精准模式下左右滑动翻页，流畅绘制模式下按住边缘即可自动滚动，两种模式均可点击或拖动缩略图跳转。“全览”将全部推子同屏展示。顶部的横屏按钮可全屏横向展开推子。</string>
+    <string name="ui_pill_touch" formatted="false">触控</string>
+    <string name="ui_pill_view" formatted="false">视图</string>
+    <string name="ui_strip_show" formatted="false">展开效果详情</string>
+    <string name="ui_strip_hide" formatted="false">收起效果详情</string>
+    <string name="ui_state_on" formatted="false">开</string>
+    <string name="ui_fx_comp" formatted="false">压缩器</string>
+    <string name="ui_fx_night" formatted="false">夜间模式</string>
+    <string name="ui_fx_level" formatted="false">响度平衡</string>
+    <string name="ui_fx_width" formatted="false">立体声宽度</string>
+    <string name="ui_fx_surround" formatted="false">虚拟环绕</string>
+    <string name="ui_fx_ears" formatted="false">双耳校准</string>
+    <string name="ui_fx_tame" formatted="false">刺耳与轰头抑制</string>
+    <string name="ui_fx_reverb" formatted="false">混响</string>
+    <string name="ui_loudness_none" formatted="false">当前达到或高于常用音量，无额外补偿。</string>
+    <string name="ui_loudness_now" formatted="false">低于常用音量 %1$s dB。当前在 50 Hz 处补偿 %2$s，在 10 kHz 处补偿 %3$s。</string>
+    <string name="ui_loudness_graph" formatted="false">等响度当前在 20 Hz 至 20 kHz 的实时补偿曲线。</string>
+    <string name="ui_usual_volume" formatted="false">常用音量</string>
+    <string name="ui_db_below_full" formatted="false">低于满音量 %1$s dB</string>
+    <string name="ui_usual_volume_for" formatted="false">适用于 %1$s。手机当前低于满音量 %2$s dB。</string>
+    <string name="ui_use_current_volume" formatted="false">设为当前音量</string>
+    <string name="help_usual_volume_title" formatted="false">常用音量</string>
+    <string name="help_usual_volume_body" formatted="false">你平时听歌时觉得三频最均衡的音量基准。达到或高于此音量时不作补偿，低于此音量越多，低高频补偿越明显。将音量调到平时大小、播放音乐，然后点击“设为当前音量”即可。每副耳机独立保存。</string>
+    <string name="ui_bass_character" formatted="false">低频质感</string>
+    <string name="ui_bass_natural" formatted="false">自然</string>
+    <string name="ui_bass_punch" formatted="false">弹性</string>
+    <string name="ui_bass_sustain" formatted="false">延音</string>
+    <string name="help_bass_character_title" formatted="false">低频质感</string>
+    <string name="help_bass_character_body" formatted="false">控制所增低频随时间变化的动态表现。“自然”为纯粹的电平提升；“弹性”先放行底鼓或贝斯的瞬态冲击再快速收尾，让击打感更利落；“延音”压住瞬态并抬升尾音，使低频更饱满绵长。“弹性”与“延音”作用于约 110 Hz 以下的极低频，需要手机支持额外的压缩器频段。</string>
+    <string name="ui_limiter_safe" formatted="false">安全</string>
+    <string name="ui_limiter_transparent" formatted="false">透明</string>
+    <string name="ui_limiter_brickwall" formatted="false">砖墙</string>
+    <string name="ui_limiter_loud" formatted="false">响亮</string>
+    <string name="ui_limiter_ceiling" formatted="false">峰值限制在 %1$s。</string>
+    <string name="ui_limiter_more" formatted="false">时间与增益</string>
+    <string name="ui_limiter_fewer" formatted="false">收起时间与增益</string>
+    <string name="ui_limiter_attack" formatted="false">起音</string>
+    <string name="ui_limiter_release" formatted="false">释放</string>
+    <string name="ui_limiter_ratio" formatted="false">压缩比</string>
+    <string name="ui_limiter_post_gain" formatted="false">后级增益</string>
+    <string name="ui_limiter_post_gain_capped" formatted="false">已封顶，防止峰值超过满刻度。降低阈值可获得更多余量。</string>
+    <string name="help_limiter_attack_title" formatted="false">起音</string>
+    <string name="help_limiter_attack_body" formatted="false">限幅器捕获峰值的反应速度。越短拦截越彻底；越长会放过打击乐瞬态的最前端，听感更自然，但也可能允许少量峰值越界。</string>
+    <string name="help_limiter_release_title" formatted="false">释放</string>
+    <string name="help_limiter_release_body" formatted="false">峰值过后限幅器松开的回弹速度。较短的释放可维持响度，但可能产生“抽吸感”；较长的释放过渡更平滑。</string>
+    <string name="help_limiter_ratio_title" formatted="false">压缩比</string>
+    <string name="help_limiter_ratio_body" formatted="false">将峰值压制在阈值处的强硬程度。50 : 1 接近硬限幅砖墙，较低的值则允许峰值略微越过阈值。</string>
+    <string name="help_limiter_post_gain_title" formatted="false">后级增益</string>
+    <string name="help_limiter_post_gain_body" formatted="false">在限幅之后将整体电平重新拉高，用于弥补较低阈值带来的音量损失。该值会自动封顶，确保最高峰值不超过满刻度，避免削波。</string>
+    <string name="ui_all_off" formatted="false">全部关闭</string>
+    <string name="ui_fold_open" formatted="false">展开设置</string>
+    <string name="ui_fold_close" formatted="false">收起设置</string>
+    <string name="ui_has_unsaved_edits" formatted="false">存在未保存的修改，应用关闭前均会保留</string>
+    <string name="ui_discard_edits" formatted="false">放弃修改</string>
+    <string name="ui_edits_discarded" formatted="false">%1$s 已恢复为上次保存的状态。</string>
+    <string name="help_discard_edits_title" formatted="false">放弃修改</string>
+    <string name="help_discard_edits_body" formatted="false">将此预设还原为上次保存的状态。在切换至其他预设再切回时，未保存的修改会一直保留直到应用关闭，可在此处将其清除。如需永久保留，请点击“更新”，或将内置预设“另存为新预设”。</string>
+    <string name="ui_unsaved_changes" formatted="false">%1$s 有未保存的更改</string>
+    <plurals name="ui_changes_added_filters">
+        <item quantity="one">新增 %1$d 个滤波器</item>
+        <item quantity="other">新增 %1$d 个滤波器</item>
+    </plurals>
+    <plurals name="ui_changes_removed_filters">
+        <item quantity="one">已删除 %1$d 个滤波器</item>
+        <item quantity="other">已删除 %1$d 个滤波器</item>
+    </plurals>
+    <plurals name="ui_changes_changed_filters">
+        <item quantity="one">已修改 %1$d 个滤波器</item>
+        <item quantity="other">已修改 %1$d 个滤波器</item>
+    </plurals>
+    <string name="ui_changes_preamp" formatted="false">前级增益</string>
+    <string name="ui_changes_faders" formatted="false">推子</string>
+    <string name="ui_changes_bass" formatted="false">低频</string>
+    <string name="ui_changes_treble" formatted="false">高频</string>
+    <string name="ui_changes_vocals" formatted="false">人声</string>
+    <string name="ui_changes_strength" formatted="false">强度</string>
+    <string name="ui_changes_correction" formatted="false">校准</string>
+    <string name="ui_changes_width" formatted="false">声场宽度</string>
+    <string name="ui_changes_crossfeed" formatted="false">交叉馈送</string>
+    <string name="ui_changes_mono" formatted="false">单声道</string>
+    <string name="ui_changes_compressor" formatted="false">压缩器</string>
+    <string name="ui_changes_clarity" formatted="false">清晰度</string>
+    <string name="ui_changes_reverb" formatted="false">混响</string>
+    <string name="ui_changes_other" formatted="false">其他设置</string>
+    <string name="ui_changes_and" formatted="false">%1$s和%2$s</string>
+    <string name="ui_saved_as" formatted="false">已另存为“%1$s”。</string>
+    <string name="ui_strip_at" formatted="false">当前 %1$s</string>
+    <string name="ui_strip_scheduled" formatted="false">当前 %1$s（来自夜间定时）</string>
+    <string name="ui_strip_comp_custom" formatted="false">自定义设置</string>
+    <string name="ui_strip_comp_off" formatted="false">未启用压缩。可在“音效”中开启压缩器，或在“设置”中开启夜间模式或响度平衡</string>
+    <string name="ui_strip_width" formatted="false">展宽 %1$s</string>
+    <string name="ui_strip_width_off" formatted="false">正常立体声。可在“音效”的“空间”中展宽声场</string>
+    <string name="ui_strip_surround_off" formatted="false">未启用。可在“音效”的“空间”中设置</string>
+    <string name="ui_strip_ears_on" formatted="false">已在 %1$s 上为左右耳启用独立均衡器</string>
+    <string name="ui_strip_ears_saved" formatted="false">已为此耳机保存听力测试，但当前未启用</string>
+    <string name="ui_strip_ears_none" formatted="false">此耳机尚未进行听力测试</string>
+    <string name="ui_strip_reverb_on" formatted="false">%1$s，强度 %2$s，作用于 %3$s</string>
+    <string name="ui_strip_reverb_waiting" formatted="false">%1$s，强度 %2$s，等待应用报告音频流</string>
+    <string name="ui_strip_reverb_off" formatted="false">无混响。可在“音效”的“空间”中选择房间类型</string>
+    <string name="ui_strip_tame" formatted="false">刺耳抑制 %1$s，轰头抑制 %2$s</string>
+    <string name="ui_strength_for" formatted="false">用于 %1$s</string>
+    <string name="ui_name_taken" formatted="false">已存在名为“%1$s”的预设，请换一个名称。</string>
+    <string name="ui_sound_scope" formatted="false">这些项会随“%1$s”一并保存。适用于所有预设的全局选项（如限幅器和夜间模式）位于“设置”中。</string>
+    <string name="ui_settings_scope" formatted="false">无论使用哪个预设，这些设置都会生效。“均衡器”和“音效”标签页用于调整当前预设本身。</string>
+    <string name="ui_stereo_and_ears" formatted="false">立体声与双耳</string>
+    <string name="ui_virtual_surround_short" formatted="false">虚拟环绕</string>
+    <string name="ui_tab_headphones" formatted="false">头戴耳机</string>
+    <string name="ui_tab_phone" formatted="false">手机</string>
+    <string name="ui_tab_earbuds" formatted="false">入耳耳机</string>
+    <string name="ui_tab_speaker" formatted="false">扬声器</string>
+    <string name="ui_tab_car" formatted="false">车载</string>
+    <string name="ui_find_earbuds" formatted="false">查找耳机校准</string>
+    <string name="ui_device_scope_phone" formatted="false">手机自带扬声器。相关设置会为其保留，并在未连接其他设备时自动启用。</string>
+    <string name="ui_device_scope_speaker" formatted="false">相关设置会为此扬声器保留，并在每次连接时自动启用。</string>
+    <string name="ui_device_scope_car" formatted="false">相关设置会为此车载设备保留，并在每次连接时自动启用。</string>
+    <string name="ui_ears_need_headphones" formatted="false">听力测试和左右耳独立均衡器需要连接头戴式或入耳式耳机。%1$s的声音会同时传入双耳，且房间声学环境也会影响双耳听感。</string>
+    <string name="ui_stereo" formatted="false">立体声</string>
+    <string name="ui_your_ears" formatted="false">双耳听感</string>
+    <string name="ui_quiet_listening" formatted="false">轻声聆听</string>
+    <string name="ui_hp_correction" formatted="false">耳机校准</string>
+    <string name="ui_hp_preset" formatted="false">自动预设</string>
+    <string name="ui_hp_scope" formatted="false">相关设置会为此输出设备保留，并在每次连接时自动启用。</string>
+    <string name="ui_saved_with" formatted="false">随“%1$s”保存</string>
+    <string name="ui_advanced_controls" formatted="false">高级控件</string>
+    <string name="ui_advanced_on" formatted="false">显示全部控件</string>
+    <string name="ui_advanced_off" formatted="false">仅显示常用控件，你修改过的项目仍会保持可见</string>
+    <string name="help_advanced_title" formatted="false">高级控件</string>
+    <string name="help_advanced_body" formatted="false">开启后将显示所有控件，包括参数均衡器、推子选项与频段数量、预设强度与前级增益、低频频率与质感、多段压缩器的各频段、限幅器时间参数、等响度直通、音频路由、分应用预设、寻峰与扫频工具以及状态详情。\n\n关闭时，任何已修改为非默认值的控件仍会保持显示，确保你的改动不会被隐藏。</string>
+    <string name="welcome_skip" formatted="false">跳过</string>
+    <string name="welcome_get_started" formatted="false">开始使用</string>
+    <string name="welcome_continue" formatted="false">继续</string>
+    <string name="welcome_finish" formatted="false">开始聆听</string>
+    <string name="welcome_step_of" formatted="false">第 %1$d 步，共 %2$d 步</string>
+    <string name="welcome_hello_title" formatted="false">欢迎使用 Eigentone</string>
+    <string name="welcome_hello_body" formatted="false">一款全局手机均衡器，让你在切换不同耳机时始终获得理想听感。</string>
+    <string name="welcome_feature_eq" formatted="false">用推子自由塑形，或从曲线模板起步</string>
+    <string name="welcome_feature_headphones" formatted="false">校准你的耳机，并根据双耳听感量身定制</string>
+    <string name="welcome_feature_presets" formatted="false">保存专属预设，切换耳机时自动应用</string>
+    <string name="welcome_hello_note" formatted="false">初始化只需约一分钟。你可以跳过任意步骤，之后随时在“设置”的“帮助”中重新打开。</string>
+    <string name="welcome_on_title" formatted="false">开启 Eigentone</string>
+    <string name="welcome_on_body" formatted="false">只要有音频播放，Eigentone 就会在后台持续工作。运行时 Android 会显示一条通知，方便你随时快捷控制。</string>
+    <string name="welcome_turn_on" formatted="false">开启 Eigentone</string>
+    <string name="welcome_on_done" formatted="false">Eigentone 已开启并正在处理声音。</string>
+    <string name="welcome_headphones_title" formatted="false">你的耳机</string>
+    <string name="welcome_headphones_body" formatted="false">耳机校准会依据公开实测数据，抹平耳机本身的频响峰谷。在此基础上，大多数人通常还喜欢稍微多一点低频。</string>
+    <string name="welcome_headphones_none" formatted="false">当前正在通过%1$s播放。连接耳机即可进行设置，或稍后在以当前播放设备命名的设备标签页中配置。</string>
+    <string name="welcome_headphones_using" formatted="false">当前使用 %1$s。</string>
+    <string name="welcome_headphones_tune" formatted="false">调整低频与高频</string>
+    <string name="welcome_headphones_tune_note" formatted="false">试试大多数人偏爱的低频增益，并与纯校准状态对比听感。</string>
+    <string name="welcome_headphones_find" formatted="false">查找耳机校准</string>
+    <string name="welcome_headphones_later" formatted="false">所有耳机相关设置都在以当前播放设备命名的设备标签页中。</string>
+    <string name="welcome_sound_title" formatted="false">寻找你的好声音</string>
+    <string name="welcome_sound_note" formatted="false">大约需要两分钟。开始前请先播放一首你熟悉的歌曲。</string>
+    <string name="welcome_sound_start" formatted="false">开始</string>
+    <string name="welcome_sound_later" formatted="false">可选步骤。稍后也可在设备标签页的“听音工具”中找到。</string>
+    <string name="welcome_hands_title" formatted="false">偏好哪种界面模式？</string>
+    <string name="welcome_hands_body" formatted="false">选择需要显示的控件数量。</string>
+    <string name="welcome_simple" formatted="false">简洁模式（推荐）</string>
+    <string name="welcome_simple_body" formatted="false">满足绝大多数人的日常需求，你改动过的控件也会自动保持可见。</string>
+    <string name="welcome_full" formatted="false">高级控件</string>
+    <string name="welcome_full_body" formatted="false">显示全部控件，包括参数均衡器、多段压缩器各频段及限幅器时间参数。</string>
+    <string name="welcome_hands_note" formatted="false">你可以通过快捷设置磁贴或桌面小组件随时开关 Eigentone，长按应用图标还能直接启动预设。</string>
+    <string name="welcome_show_again" formatted="false">重新显示欢迎引导</string>
+    <string name="help_welcome_title" formatted="false">欢迎引导</string>
+    <string name="help_welcome_body" formatted="false">首次启动时显示的简短初始化流程，涵盖开启 Eigentone、配置耳机校准、寻找偏好声音以及选择界面控件数量。重新运行不会丢失任何已有设置。</string>
+    <string name="welcome_hands_where" formatted="false">之后随时可在“设置”的“控件”中更改。</string>
+    <string name="tour_step_of" formatted="false">第 %1$d 步，共 %2$d 步</string>
+    <string name="tour_next" formatted="false">下一步</string>
+    <string name="tour_done" formatted="false">完成</string>
+    <string name="tour_take" formatted="false">开始导览</string>
+    <string name="tour_power_title" formatted="false">电源与直通</string>
+    <string name="tour_power_body" formatted="false">电源开关用于启停 Eigentone；直通可让你在相同响度下临时对比关闭处理后的原声，确保对比客观公正。</string>
+    <string name="tour_presets_title" formatted="false">你的预设</string>
+    <string name="tour_presets_body" formatted="false">点击名称即可切换预设。当前使用、已收藏以及你自建的预设会排在前面。</string>
+    <string name="tour_strip_title" formatted="false">运行状态栏</string>
+    <string name="tour_strip_body" formatted="false">显示当前输出设备和已开启的音效。点击可查看各项功能的实时工作状态。</string>
+    <string name="tour_faders_title" formatted="false">塑造声音</string>
+    <string name="tour_faders_body" formatted="false">拖动推子帽即可调节，双击推子可恢复为当前预设保存的数值。下方的曲线模板是很好的调音起点。</string>
+    <string name="tour_save_title" formatted="false">保存或放弃更改</string>
+    <string name="tour_save_body" formatted="false">修改预设后，底部会出现“保存”和“放弃”操作栏。在此之前，即使切到其他预设再切回来，你的修改也都会暂存。</string>
+    <string name="tour_tabs_title" formatted="false">四个标签页</string>
+    <string name="tour_tabs_body" formatted="false">“均衡器”用于调整频响曲线，“音效”用于调节音色与空间感等，“预设”管理你的所有调音方案；最后一个标签页以当前播放设备命名（如“头戴耳机”或“手机”），用于针对该设备做专属适配。</string>
+    <string name="tour_settings_title" formatted="false">设置</string>
+    <string name="tour_settings_body" formatted="false">包含音量、限幅器等适用于所有预设的全局选项，以及“高级控件”开关。本导览也可在“设置”的“帮助”中再次查看。</string>
+    <string name="tour_offer_title" formatted="false">快速熟悉界面</string>
+    <string name="tour_offer_body" formatted="false">只需 30 秒带你逛完主界面。Eigentone 近期重新整理了布局，老用户也值得一看。</string>
+    <string name="tour_offer_start" formatted="false">开始导览</string>
+    <string name="help_tour_title" formatted="false">界面导览</string>
+    <string name="help_tour_body" formatted="false">简短介绍主界面的各个区域，按顺序逐项说明。导览过程中不会更改你的任何设置。</string>
+    <string name="ui_live_spectrum" formatted="false">实时频谱</string>
+    <string name="ui_use_latest_check" formatted="false">更新为最新测试结果</string>
+    <string name="ui_correction_from_check_on" formatted="false">当前使用的校准来自较早的一次测试。此操作将替换为 %1$s 的测试结果。</string>
+    <string name="welcome_background_title" formatted="false">锁屏后保持运行</string>
+    <string name="welcome_background_body" formatted="false">Android 的电池优化可能会在后台终止 Eigentone，导致息屏后均衡器失效。允许后台运行可确保音效持续生效。</string>
+    <string name="welcome_background_done" formatted="false">已允许后台运行，息屏后均衡器也会持续工作。</string>
+    <string name="welcome_playing_title" formatted="false">识别正在播放的应用</string>
+    <string name="welcome_playing_body" formatted="false">可选。授予权限后，状态栏可显示当前播放应用的名称，且支持分应用预设。该权限在 Android 中归类于“通知使用权”，但 Eigentone 仅用于识别正在播放的应用。</string>
+    <string name="welcome_playing_allow" formatted="false">授予权限</string>
+    <string name="welcome_playing_done" formatted="false">Eigentone 现在可以识别正在播放的应用。</string>
+    <string name="ui_debug_console" formatted="false">调试控制台</string>
+    <string name="ui_debug_console_detail" formatted="false">查看 Eigentone 实时日志，便于反馈问题时复制或分享。</string>
+    <string name="ui_console_eigentone" formatted="false">仅 Eigentone</string>
+    <string name="ui_console_everything" formatted="false">全部日志</string>
+    <string name="ui_console_note" formatted="false">仅包含 Eigentone 自身进程的日志。除非你主动分享，否则不会上传任何数据。</string>
+    <string name="ui_console_empty" formatted="false">暂无日志。开启 Eigentone 或播放音频后，日志消息将显示在这里。</string>
+    <string name="ui_console_pause" formatted="false">暂停</string>
+    <string name="ui_console_resume" formatted="false">继续</string>
+    <string name="ui_console_copy" formatted="false">复制</string>
+    <string name="ui_console_share" formatted="false">分享</string>
+    <string name="help_console_title" formatted="false">调试控制台</string>
+    <string name="help_console_body" formatted="false">实时展示 Eigentone 的运行动态，例如挂载了哪些应用、手机系统接受了哪些参数以及出现的报错。“仅 Eigentone”只显示应用自身日志，“全部日志”还会包含来自进程内的 Android 系统日志（如音频子系统消息）。反馈 Bug 时可复制或分享这些日志。</string>
+    <string name="ui_open_source" formatted="false">开源协议</string>
+    <string name="ui_open_source_body" formatted="false">Eigentone %1$s 是一款基于 GNU GPL v3 协议的自由开源软件，任何人都可以阅读、修改和分享源代码。</string>
+    <string name="ui_view_source" formatted="false">在 GitHub 上查看源代码</string>
+    <string name="ui_report_problem" formatted="false">反馈问题</string>
+    <string name="ui_report_problem_detail" formatted="false">或在 GitHub 上提出功能建议。</string>
+    <string name="help_open_source_title" formatted="false">开源协议</string>
+    <string name="help_open_source_body" formatted="false">Eigentone 的源代码已依据 GNU 通用公共许可证第 3 版（GPL v3）公开在 GitHub 上。你可以自由查阅代码实现、自行编译，或提交改进建议。</string>
+    <string name="ui_refine" formatted="false">精调我的声音</string>
+    <string name="ui_refine_detail" formatted="false">通过两两盲听对比，精细微调当前声音</string>
+    <string name="help_refine_title" formatted="false">精调我的声音</string>
+    <string name="help_refine_body" formatted="false">对当前声音做进一步精细微调。你会听到两个响度一致、顺序随机、略有差异的版本，只需选出更好听的一个。单次选择可能存在偶然性，因此系统不会仅凭一次作答就下结论，而是综合分析所有结果，并优先挑选它最拿不准的组合继续对比——先定大方向，再扣细节。最后会安排一次与原声音的盲听对比，只有当你选中精调版时才会应用改动。</string>
+    <string name="ui_refine_intro" formatted="false">“精调”将对“%1$s”进行微调。你将依次试听 A、B 两个版本并选出更好听的一个。两者响度完全一致且左右位置随机互换，完全由音色决定胜负。全程需进行 12 至 24 轮对比，耗时几分钟。</string>
+    <string name="ui_refine_start" formatted="false">开始精调</string>
+    <string name="ui_refine_round" formatted="false">第 %1$d 轮对比（最多 %2$d 轮）</string>
+    <string name="ui_refine_question" formatted="false">哪一个更好听？</string>
+    <string name="ui_refine_listen_tip" formatted="false">切换前请先听几秒钟，给耳朵一点适应时间；频繁快速切换反而更难听出差别。</string>
+    <string name="ui_refine_hint" formatted="false">差异可能非常细微。凭第一直觉选择即可，如果听不出区别请如实选择，这对算法同样有帮助。</string>
+    <string name="ui_refine_final" formatted="false">最终盲听对比</string>
+    <string name="ui_refine_final_body" formatted="false">以下两个版本一个是你原来的声音，另一个是精调后的声音。你更喜欢哪一个？</string>
+    <string name="ui_refine_nothing" formatted="false">未发现需要调整之处</string>
+    <string name="ui_refine_nothing_body" formatted="false">根据你的选择，没有发现值得应用的改动，因此“%1$s”保持原样。</string>
+    <string name="ui_refine_kept" formatted="false">你更喜欢原来的声音</string>
+    <string name="ui_refine_kept_body" formatted="false">在盲听对比中你选择了原始声音，因此未做任何更改。</string>
+    <string name="ui_refine_applied" formatted="false">精调完成</string>
+    <string name="ui_refine_applied_body" formatted="false">在盲听对比中你选择了精调后的声音。新曲线已作为未保存更改加载到“%1$s”的推子上，请在底部操作栏选择保存或放弃。</string>
+    <string name="ui_refine_change" formatted="false">变化详情</string>
+    <string name="ui_refine_steady" formatted="false">在 %2$d 组重复对比中，你有 %1$d 组给出了相同选择。</string>
+    <string name="ui_refine_unsteady" formatted="false">在 %2$d 组重复对比中，你有 %1$d 组第二次选择了不同答案——面对细微差异时这很正常。最终结果会侧重你前后一致的判断。</string>
+    <string name="ui_ear_correction_updated" formatted="false">已根据最新测试更新双耳校准。</string>
+    <string name="ui_ear_correction_removed" formatted="false">已移除双耳校准。</string>
+    <string name="help_report_problem_title" formatted="false">反馈问题</string>
+    <string name="help_report_problem_body" formatted="false">打开 Eigentone 的 GitHub Issues 页面，用于反馈故障或提出建议。建议先复制状态详情并粘贴到问题中，方便更快定位原因。</string>
+    <string name="ui_preset_level" formatted="false">预设电平</string>
+    <string name="ui_tone_reset" formatted="false">音色已重置。</string>
+    <string name="ui_balance_left" formatted="false">左 %1$s</string>
+    <string name="ui_balance_right" formatted="false">右 %1$s</string>
+    <string name="ui_filter_deleted" formatted="false">已删除滤波器。</string>
+    <string name="ui_not_saved" formatted="false">%1$s（未保存）</string>
+    <string name="ui_quiet_turn_on" formatted="false">降低音量时自动补偿低频与高频，已针对 %1$s 调校。</string>
+    <string name="ui_shape_at" formatted="false">%1$s（%2$s）</string>
+    <string name="ui_shape_on_preset" formatted="false">%1$s + %2$s</string>
+    <string name="ui_stop_test_title" formatted="false">中止测试？</string>
+    <string name="ui_stop_test_body" formatted="false">目前的测试作答将会丢失，声音也会恢复原样。</string>
+    <string name="ui_keep_going" formatted="false">继续测试</string>
+    <string name="ui_strip_open_setting" formatted="false">打开此设置</string>
+    <string name="ui_preset_copy" formatted="false">%1$s 副本</string>
+    <string name="ui_duplicate_preset" formatted="false">创建副本</string>
+    <string name="ui_duplicate_preset_named" formatted="false">复制“%1$s”</string>
+    <string name="ui_favourite" formatted="false">收藏</string>
+    <string name="ui_compare_curves" formatted="false">曲线对比</string>
+    <string name="ui_compare_curves_detail" formatted="false">同屏对比两个预设的曲线，并用文字解读差异</string>
+    <string name="ui_compare_curves_intro" formatted="false">选择两个预设。两条曲线会画在同一张图上，下方会说明第一个预设相比第二个在各频段的增减。此页面不会改变当前声音。</string>
+    <string name="ui_curve_first" formatted="false">预设一（实线）</string>
+    <string name="ui_curve_second" formatted="false">预设二（虚线）</string>
+    <string name="ui_curve_differences" formatted="false">差异分析</string>
+    <string name="ui_curve_differences_note" formatted="false">已扣除整体响度差，相当于等响度对比。小于 1 dB 的差异对大多数人而言几乎听不出来。</string>
+    <string name="ui_curve_same" formatted="false">“%1$s”与“%2$s”全频段相差不超过 1 dB，听感应该几乎一致。</string>
+    <string name="ui_curve_small" formatted="false">“%1$s”与“%2$s”差异微弱，各频段均小于 1 dB。</string>
+    <string name="ui_curve_range" formatted="false">%1$s 至 %2$s</string>
+    <string name="ui_curve_more" formatted="false">“%1$s”的%2$s更多，在 %4$s 频段约多 %3$s。</string>
+    <string name="ui_curve_less" formatted="false">“%1$s”的%2$s更少，在 %4$s 频段约少 %3$s。</string>
+    <string name="ui_curve_warmer" formatted="false">“%1$s”比“%2$s”更温暖饱满</string>
+    <string name="ui_curve_brighter" formatted="false">“%1$s”比“%2$s”更明亮通透</string>
+    <string name="ui_region_deep_bass" formatted="false">极低频</string>
+    <string name="ui_region_bass" formatted="false">低频</string>
+    <string name="ui_region_lower_mids" formatted="false">中低频</string>
+    <string name="ui_region_mids" formatted="false">中频</string>
+    <string name="ui_region_presence" formatted="false">临场感频段</string>
+    <string name="ui_region_treble" formatted="false">高频</string>
+    <string name="ui_region_air" formatted="false">极高频空气感</string>
+    <string name="help_compare_curves_title" formatted="false">曲线对比</string>
+    <string name="help_compare_curves_body" formatted="false">将两个预设的曲线叠画在同一张图上（第一个为实线，第二个为虚线），并按频段说明第一个预设相对第二个的差异：极低频（20 至 60 Hz）、低频（60 至 250 Hz）、中低频（250 至 500 Hz）、中频（500 Hz 至 2 kHz）、临场感频段（2 至 5 kHz，决定人声贴耳度与清晰度）、高频（5 至 10 kHz）及极高频空气感（10 kHz 以上）。此处展示的是均衡器曲线而非实际入耳测量结果，建议结合“双声对比”实际试听决定。</string>
+    <string name="ui_curve_headline" formatted="false">“%1$s”相对“%2$s”的差异</string>
+    <string name="ui_curve_row_more" formatted="false">%1$s更多</string>
+    <string name="ui_curve_row_less" formatted="false">%1$s更少</string>
+    <string name="ui_curve_same_short" formatted="false">没有任何频段差异达到 1 dB。</string>
+    <string name="ui_curve_small_short" formatted="false">所有频段差异均在 1 dB 以内，大多数人难以察觉。</string>
+    <string name="ui_compare_presets" formatted="false">对比预设</string>
+    <string name="ui_refine_this" formatted="false">精调此声音</string>
+    <string name="ui_refine_this_detail" formatted="false">差不多满意但还差一点？通过两两对比微调</string>
+    <string name="ui_notice_undone" formatted="false">已撤销：%1$s</string>
+    <string name="ui_device_unsaved" formatted="false">%1$s 有未保存的设置</string>
+    <string name="ui_assigned_to_output" formatted="false">已将“%1$s”绑定至 %2$s。</string>
+    <string name="ui_unassigned_output" formatted="false">%1$s 不再自动加载专属预设。</string>
+    <string name="ui_unsaved_changes_and_device" formatted="false">“%1$s”和 %2$s 有未保存的更改</string>
+    <string name="ui_all_discarded" formatted="false">“%1$s”及设备设置均已恢复为已保存状态。</string>
+    <string name="ui_device_changes_mode" formatted="false">降噪模式</string>
+    <string name="ui_device_changes_auto" formatted="false">自动切换</string>
+    <string name="ui_device_changes_ears" formatted="false">双耳校准</string>
+    <string name="ui_device_changes_quiet" formatted="false">轻声聆听</string>
+    <string name="ui_device_discarded" formatted="false">设备设置已恢复为已保存状态。</string>
+    <string name="ui_device_saved" formatted="false">设备设置已保存。</string>
+    <string name="ui_theme_colour" formatted="false">主题配色</string>
+    <string name="ui_colour_phone" formatted="false">跟随手机配色</string>
+    <string name="ui_colour_blue" formatted="false">蓝色</string>
+    <string name="ui_colour_teal" formatted="false">青色</string>
+    <string name="ui_colour_green" formatted="false">绿色</string>
+    <string name="ui_colour_amber" formatted="false">琥珀色</string>
+    <string name="ui_colour_orange" formatted="false">橙色</string>
+    <string name="ui_colour_red" formatted="false">红色</string>
+    <string name="ui_colour_pink" formatted="false">粉色</string>
+    <string name="ui_colour_purple" formatted="false">紫色</string>
+    <string name="ui_colour_custom" formatted="false">自定义颜色</string>
+    <string name="ui_colour_hue" formatted="false">色相</string>
+    <string name="help_theme_colour_title" formatted="false">主题配色</string>
+    <string name="help_theme_colour_body" formatted="false">用于生成应用 Material You 主题的基色。Android 12 及以上系统可跟随壁纸配色；你也可以直接挑选色板，或点击彩虹图标用滑块自选任意色相。此项不影响音质。</string>
+    <string name="ui_accessibility" formatted="false">无障碍</string>
+    <string name="ui_text_size" formatted="false">字体大小</string>
+    <string name="ui_text_size_phone" formatted="false">跟随系统</string>
+    <string name="ui_text_size_large" formatted="false">大</string>
+    <string name="ui_text_size_larger" formatted="false">特大</string>
+    <string name="help_text_size_title" formatted="false">字体大小</string>
+    <string name="help_text_size_body" formatted="false">在系统字号基础上，将应用内文字再放大约七分之一或三分之一。手机系统本身的字体大小设置依然会叠加生效。</string>
+    <string name="ui_high_contrast" formatted="false">高对比度</string>
+    <string name="help_high_contrast_title" formatted="false">高对比度</string>
+    <string name="help_high_contrast_body" formatted="false">加深灰色文字、边框、分隔线与滑块轨道的颜色，使其更接近正文颜色，提升辨识度。</string>
+    <string name="ui_haptics" formatted="false">触感振动</string>
+    <string name="help_haptics_title" formatted="false">触感振动</string>
+    <string name="help_haptics_body" formatted="false">当滑块或推子经过默认值、滑到端点，或点击电源开关、直通、保存按钮时提供轻微触感反馈。系统自身的触摸反馈设置也会控制此功能开关。</string>
+    <string name="ui_long_notices" formatted="false">延长提示停留时间</string>
+    <string name="help_long_notices_title" formatted="false">延长提示停留时间</string>
+    <string name="help_long_notices_body" formatted="false">屏幕底部的提示条及其附带的“撤销”按钮停留时间延长为原来的两倍。</string>
+    <string name="ui_pick_a_fader" formatted="false">选择一个推子</string>
+    <string name="ui_eq_precision" formatted="false">均衡器精度</string>
+    <string name="ui_eq_precision_standard" formatted="false">标准</string>
+    <string name="ui_eq_precision_fine" formatted="false">精细</string>
+    <string name="help_eq_precision_title" formatted="false">均衡器精度</string>
+    <string name="help_eq_precision_body" formatted="false">决定实际声音对均衡器曲线的贴合程度。“标准”采用 128 频段，足以应对耳机校准、图形均衡器和音色调节；“精细”采用 256 频段，对窄带参数滤波器的还原精度约为标准的两倍，但每次全局切换（如直通、对比、切换预设）的生效耗时也会翻倍。更改精度会重启均衡器，声音可能短暂中断。若手机不支持“精细”模式，将自动回退到“标准”，实际生效频段数可在“状态”中查看。</string>
+    <string name="ui_dismiss" formatted="false">关闭</string>
+    <string name="ui_safe_adjust_row" formatted="false">你的微调值</string>
+    <string name="ui_safe_source_bluetooth" formatted="false">蓝牙耳机典型值。此为欧盟市场在售耳机的最大声压上限，也是 Android 系统声音剂量的默认假设值。</string>
+    <string name="ui_safe_source_wired" formatted="false">有线耳机典型值。在下方选择具体型号可获得更准确的估算。</string>
+    <string name="ui_safe_source_kids" formatted="false">符合欧盟儿童耳机音量上限标准的限音儿童耳机。</string>
+    <string name="ui_safe_source_model" formatted="false">%1$s：厂商标称灵敏度 %2$s dB/V，手机满音量输出 %3$s V。数据来源：The Phone Path（CC BY 4.0）。</string>
+    <string name="ui_safe_source_matched" formatted="false">已根据你的校准预设自动匹配。</string>
+    <string name="ui_safe_headphones" formatted="false">你的耳机</string>
+    <string name="ui_safe_headphones_typical" formatted="false">常规耳机，满音量 100 dBA</string>
+    <string name="ui_safe_headphones_kids" formatted="false">限音儿童耳机，85 dBA</string>
+    <string name="ui_safe_headphones_auto" formatted="false">从我的校准预设自动匹配</string>
+    <string name="ui_safe_headphones_auto_none" formatted="false">从我的校准预设自动匹配（未找到，改用常规值）</string>
+    <string name="ui_safe_headphones_model" formatted="false">%1$s，满音量 %2$d dBA</string>
+    <string name="ui_safe_headphones_search" formatted="false">搜索有线耳机型号</string>
+    <string name="ui_safe_headphones_none" formatted="false">未找到匹配型号，已改用常规耳机数值。</string>
+    <string name="ui_safe_headphones_bluetooth_note" formatted="false">蓝牙耳机的最大音量由其内置功放决定，目前尚无逐型号公开实测数据。因此除限音儿童耳机外，均按常规耳机估算。</string>
+    <string name="ui_safe_headphones_count" formatted="false">收录 %1$d 款有线耳机厂商数据。来源：The Phone Path（CC BY 4.0）。</string>
+    <string name="ui_safe_phone_output" formatted="false">手机满音量输出电压</string>
+    <string name="ui_safe_output_auto" formatted="false">自动（%1$s V）</string>
+    <string name="ui_safe_output_volts" formatted="false">%1$s V</string>
+    <string name="ui_safe_output_detail" formatted="false">欧版手机通常约 0.5 V，其他多数手机约 1 V，部分小尾巴转接头可达 2 V。</string>
+    <string name="ui_safe_trim" formatted="false">比估算更响或更轻</string>
+    <string name="ui_safe_trim_detail" formatted="false">如果你实测过耳机声压，或明确知道它的实际响度与估算有偏差，可在此修正。</string>
+    <string name="help_safe_headphones_title" formatted="false">你的耳机</string>
+    <string name="help_safe_headphones_body" formatted="false">不同型号耳机在满音量下的最大响度差异很大，可达 20 dBA 甚至更高。
+
+对于有线耳机，最大声压由厂商标称灵敏度（一定电压下的输出响度）以及手机满音量时的输出电压共同决定。Eigentone 内置了约 400 款有线耳机的公开参数（源自 The Phone Path，CC BY 4.0），并会尽量从你的校准预设中自动匹配型号。
+
+对于蓝牙耳机，最大声压取决于耳机内置功放，而厂商通常不会公布此参数。默认按 100 dBA 估算，这既是欧盟在售耳机播放常规音乐的最大声压上限，也是 Android 系统声音剂量的默认假设。
+
+限音儿童耳机在设计上会将最大音量限制在 85 dBA。</string>
+    <string name="help_safe_trim_title" formatted="false">比估算更响或更轻</string>
+    <string name="help_safe_trim_body" formatted="false">如果你掌握更准确的参考值（例如通过声级计实测或专业评测数据），可在此上调或下调此耳机的估算声压。此设置不会改变实际声音。</string>
+    <string name="ui_safe_headphones_adjusted" formatted="false">%1$s，已修正 %2$s</string>
+    <string name="ui_settings_version" formatted="false">Eigentone %1$s</string>
+    <string name="ui_every_band" formatted="false">全部频段</string>
+    <string name="ui_band_all" formatted="false">全部</string>
+    <string name="ui_mixed" formatted="false">混合</string>
+    <string name="ui_chain" formatted="false">音频链路</string>
+    <string name="ui_fold_chain" formatted="false">查看声音经过的完整路径及沿途启用的处理环节</string>
+    <string name="ui_chain_apps" formatted="false">正在播放的应用</string>
+    <string name="ui_chain_engine_off" formatted="false">Eigentone 已关闭，声音直接输出到设备。</string>
+    <string name="ui_chain_bypassed" formatted="false">直通已开启，以下所有处理环节当前均已跳过。</string>
+    <string name="ui_chain_per_app" formatted="false">分应用处理</string>
+    <string name="ui_chain_before_mix" formatted="false">混音之前</string>
+    <string name="ui_chain_level_in" formatted="false">输入电平</string>
+    <string name="ui_chain_curve" formatted="false">均衡器曲线</string>
+    <string name="ui_chain_dynamics" formatted="false">动态处理</string>
+    <string name="ui_chain_phone_effects" formatted="false">系统自带音效</string>
+    <string name="ui_chain_mono" formatted="false">单声道</string>
+    <string name="ui_chain_input" formatted="false">输入电平</string>
+    <string name="ui_chain_headroom_auto" formatted="false">已自动为增益留出动态余量</string>
+    <string name="ui_chain_headroom_manual" formatted="false">自动动态余量已关闭</string>
+    <string name="ui_chain_centred" formatted="false">居中</string>
+    <string name="ui_chain_left">左 %1$s</string>
+    <string name="ui_chain_right">右 %1$s</string>
+    <string name="ui_chain_flat" formatted="false">平直</string>
+    <string name="ui_chain_correction" formatted="false">耳机校准</string>
+    <string name="ui_chain_width_gentle" formatted="false">通过均衡器柔和过渡</string>
+    <string name="ui_chain_bass">低频 %1$s</string>
+    <string name="ui_chain_treble">高频 %1$s</string>
+    <string name="ui_chain_vocals">人声 %1$s</string>
+    <string name="ui_chain_tuner">低频微调 %1$s</string>
+    <string name="ui_chain_scheduled" formatted="false">按定时计划运行</string>
+    <string name="ui_chain_using_it">等待中，%1$s 正在占用压缩器</string>
+    <string name="ui_chain_needs_shell" formatted="false">等待 Shell 权限</string>
+    <string name="ui_chain_failed">启动失败：%1$s</string>
+    <string name="ui_chain_reverb_waiting" formatted="false">等待应用开始播放</string>
+    <string name="ui_chain_layering">正在叠加 %1$s</string>
+    <string name="ui_chain_evened" formatted="false">已均衡化</string>
+    <string name="ui_chain_video" formatted="false">视频应用</string>
+    <string name="ui_chain_games" formatted="false">游戏</string>
+    <string name="ui_chain_video_games" formatted="false">视频应用和游戏</string>
+    <string name="ui_chain_skipped">已为%1$s跳过，以保证音画同步</string>
+    <string name="ui_chain_codec">通过 %1$s</string>
+    <string name="ui_chain_state_on" formatted="false">运行中</string>
+    <string name="ui_chain_state_waiting" formatted="false">已启用，等待触发</string>
+    <string name="ui_chain_state_off" formatted="false">已关闭</string>
+    <plurals name="ui_chain_apps_count">
+        <item quantity="one">%1$d 个应用</item>
+        <item quantity="other">%1$d 个应用</item>
+    </plurals>
+    <string name="ui_choose_assigned_title">为 %1$s 选择预设</string>
+    <string name="ui_choose_assigned_label" formatted="false">选择已绑定的预设</string>
+    <string name="ui_built_in_presets" formatted="false">内置预设</string>
+    <string name="ui_assign_choice_assigned" formatted="false">已绑定</string>
+    <string name="ui_assign_choice_in_use" formatted="false">使用中</string>
+    <string name="ui_strip_shell_stopped" formatted="false">Shell 已停止</string>
+    <string name="ui_strip_shell_waiting">Shell 权限已停止，以下功能暂未运行：%1$s。点击重新启动。</string>
+    <string name="ui_strip_shell_codec" formatted="false">蓝牙编码</string>
+    <string name="ui_power_shell_running" formatted="false">Shell 权限运行中</string>
+    <string name="ui_safe_show_details" formatted="false">计算方式</string>
+    <string name="ui_safe_graph_quiet" formatted="false">当前无音频播放。虚线表示此音量下音乐的估算响度。</string>
+    <string name="ui_safe_graph_off" formatted="false">开启实时电平测量即可查看音乐响度波动。虚线表示此音量下音乐的估算响度。</string>
+    <string name="ui_safe_measure" formatted="false">播放音乐时实时测量电平</string>
+    <string name="ui_safe_measure_detail" formatted="false">在图表中绘制音乐实际响度。需要麦克风权限，但绝不会录音。</string>
+    <string name="ui_safe_measure_by_analyser" formatted="false">实时频谱分析仪开启时会自动同步测量。</string>
+    <string name="help_safe_measure_body" formatted="false">每秒多次读取手机输出的实际音乐响度，并绘制在“安全音量”图表中。未开启时，图表仅显示该音量下的理论估算值。
+
+Android 仅允许应用通过归属于麦克风权限下的系统接口测量播放电平。Eigentone 绝不使用麦克风，也不会录制或保存任何音频，仅临时保留最近半分钟的电平数据用于绘图。
+
+仅在播放音乐时运行。由于实时频谱分析仪同样会测量电平，因此分析仪开启时本功能也会保持开启。</string>
+    <string name="ui_safe_graph_turn_on" formatted="false">开启</string>
+    <string name="ui_safe_graph_live">估算 %1$s，当前约 %2$d dBA</string>
+    <string name="ui_fold_safe_details" formatted="false">耳机参数、综合估算以及高响度声音的权重说明</string>
+    <string name="ui_strip_no_effects" formatted="false">无音效</string>
+    <string name="ui_strip_rest_off" formatted="false">其余均已关闭</string>
+    <string name="ui_strip_all_off" formatted="false">所有音效均已关闭</string>
+    <string name="ui_strip_open_chain" formatted="false">打开音频链路</string>
+    <plurals name="ui_strip_more">
+        <item quantity="one">另有 %1$d 项音效已开启</item>
+        <item quantity="other">另有 %1$d 项音效已开启</item>
+    </plurals>
+    <string name="ui_safe_key_typical" formatted="false">估算值</string>
+    <string name="ui_safe_key_middle" formatted="false">实测电平</string>
+    <string name="ui_safe_key_range" formatted="false">响度波动范围</string>
+    <string name="ui_safe_sum" formatted="false">综合计算</string>
+    <string name="help_every_preset_title" formatted="false">适用于所有预设</string>
+    <string name="ui_group_sound" formatted="false">声音</string>
+    <string name="ui_group_apps" formatted="false">应用</string>
+    <string name="ui_group_look" formatted="false">外观与体验</string>
+    <string name="ui_group_setup" formatted="false">配置</string>
+    <string name="ui_group_help" formatted="false">帮助</string>
+</resources>
